@@ -12,5 +12,8 @@
 
 * READ
   * Exploring Arduino Ch. 1-2.
+  * 3-5 paragraph response to [Design Noir](http://ryanraffa.com/parsons/2010_fall/thesis/readings/design-noir-resized.pdf) Section 01 - **post your response in the wiki page below**
 
 ### Your Homework
+
+* Andy - [my response]()
