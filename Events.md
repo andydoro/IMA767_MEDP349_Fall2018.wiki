@@ -10,7 +10,7 @@ light and sound installation
 ## September
 
 ### September 22-23
-[Maker Faire](https://makerfaire.com/new-york/)
+[Maker Faire](https://makerfaire.com/new-york/)   
 New York Hall of Science, Flushing-Corona Meadows
 
 ### September 29, 1-5pm
