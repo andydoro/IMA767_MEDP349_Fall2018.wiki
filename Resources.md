@@ -13,8 +13,8 @@
 
 ## Suppliers
 ### Electronics
-* [Adafruit](https://www.adafruit.com/)
-* [Sparkfun](https://www.sparkfun.com/)
+* [Adafruit](https://www.adafruit.com/) - based in NYC
+* [Sparkfun](https://www.sparkfun.com/) - based in Boulder, CO
 * [Tinkersphere](http://tinkersphere.com/) - local supplier in LES
 * [Micro Center](http://www.microcenter.com/site/stores/brooklyn.aspx) - large store in Sunset Park with some physical computing supplies
 * [Leeds Radio](http://www.leedsradio.com/) - electronics store in the Bronx
@@ -40,6 +40,7 @@ check websites for open days!
 * [JC Fab Lab](http://jcfablab.com/) - Jersey City
 
 ## Other Relevant Organizations
+* [Pioneer Works](https://pioneerworks.org/)
 * [Eyebeam](https://www.eyebeam.org/)
 * [New Lab](https://newlab.com/)
 
