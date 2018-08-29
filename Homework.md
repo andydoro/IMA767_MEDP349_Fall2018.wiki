@@ -3,6 +3,7 @@
 
 * SIGN UP
   * [create github account](https://github.com/)
+  * [fill out this survey](https://docs.google.com/forms/d/e/1FAIpQLSd19WPKe7AWH16bxK15IiemjA2AH1BUWcWpe2lmVrSZDj1-2w/viewform)
 * BUY 
   * [Exploring Arduino by Jeremy Blum](https://www.exploringarduino.com/) (available at the Hunter Bookstore!)
   * Arduino kit:
