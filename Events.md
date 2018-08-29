@@ -9,6 +9,6 @@ light and sound installation
 ## September
 
 ### September 29, 1-5pm
-Valentino Pier, Red Hook, Brooklyn
-[Red Hook Regatta](https://pioneerworks.org/red-hook-regatta-2018/)
+Valentino Pier, Red Hook, Brooklyn  
+[Red Hook Regatta](https://pioneerworks.org/red-hook-regatta-2018/)  
 DIY remote control boat race
