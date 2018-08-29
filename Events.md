@@ -4,7 +4,7 @@ listing of interesting and relevant events and exhibitions
 
 ### Wednesdays through Saturdays, 2pm-midnight
 [Dreamhouse](http://www.melafoundation.org/directions.htm)  
-Tribeca
+Tribeca. 
 light and sound installation 
 
 ## September
