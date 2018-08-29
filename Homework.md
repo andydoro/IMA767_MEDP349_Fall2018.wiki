@@ -12,7 +12,7 @@
     * [ARDX kit from Tinkersphere](http://tinkersphere.com/boards/1443-ardx-arduino-kit-nyc.html) (can buy in person)
 
 * READ
-  * Exploring Arduino Ch. 1-2.
+  * Exploring Arduino Ch. 1.
   * 3-5 paragraph response to [Design Noir](http://ryanraffa.com/parsons/2010_fall/thesis/readings/design-noir-resized.pdf) Section 01 - **post your response in the wiki page below**
 
 ### Your Homework
