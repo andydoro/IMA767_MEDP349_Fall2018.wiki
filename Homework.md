@@ -17,6 +17,12 @@
 
 * CODE
   * Once you've received your Arduino Starter Kit, try to get [blink](https://www.arduino.cc/en/Tutorial/Blink) running. Try modifying it.
+  * The two tutorials below should be helpful- read and watch:
+  * Arduino "Hello World" - Blink
+    * [Ladyada's blink](https://learn.adafruit.com/ladyadas-learn-arduino-lesson-number-1/introduction)
+    * [Digital Output](https://vimeo.com/album/2801639/video/86534049) - video showing basic blink program
+
+
 
 
 ### Your Homework
