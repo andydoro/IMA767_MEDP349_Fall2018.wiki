@@ -18,4 +18,5 @@
 ### Your Homework
 
 * Andy - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Andy-design-noir-response)
-* [my new link](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/my-new-page)  
+* [my new link](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/my-new-page) 
+* Scarlet - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Scarlett's-response)
