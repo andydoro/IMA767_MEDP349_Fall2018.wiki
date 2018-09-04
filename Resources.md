@@ -43,6 +43,7 @@ check websites for open days!
 * [Pioneer Works](https://pioneerworks.org/)
 * [Eyebeam](https://www.eyebeam.org/)
 * [New Lab](https://newlab.com/)
+* [Material Connexion](https://www.materialconnexion.com/) - advanced materials library
 
 ## Test Equipment
 * [multimeter](https://www.adafruit.com/?q=multimeter)
