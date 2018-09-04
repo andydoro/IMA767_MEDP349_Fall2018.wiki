@@ -9,7 +9,7 @@ You should get more technical as you go into the details of your project. For ex
   * Include photos, videos, screen captures, etc. If it's interactive, show the interaction with a video.
   * How does it work?
     * Include your circuit, technical diagrams, code, etc.
-    * Code must be well-commented.
+    * Code must be [well-commented](https://www.arduino.cc/en/Reference/StyleGuide).
 
 ## Process
 * Document your project as you go, from start to finish.
