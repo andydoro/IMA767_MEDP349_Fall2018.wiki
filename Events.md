@@ -11,8 +11,7 @@ light and sound installation
 
 ### September 5 - October 21  
 [Rafael Lozano-Hemmer, Confirmation Bias](https://bitforms.art/exhibitions/lozano-hemmer-2018)  
-[Bitforms](https://bitforms.art/)   
-LES
+[Bitforms](https://bitforms.art/), LES
 
 
 ### September 22-23
