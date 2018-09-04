@@ -17,7 +17,7 @@
 * [Sparkfun](https://www.sparkfun.com/) - based in Boulder, CO
 * [Tinkersphere](http://tinkersphere.com/) - local supplier in LES
 * [Micro Center](http://www.microcenter.com/site/stores/brooklyn.aspx) - large store in Sunset Park with some physical computing supplies
-* [Leeds Radio](http://www.leedsradio.com/) - electronics store in the Bronx
+* [Leeds Radio](http://www.leedsradio.com/) - electronics store in Port Morris, the Bronx
 * [Digikey](https://www.digikey.com/) - wholesale electronics
 * [Mouser](https://www.mouser.com/) - wholesale electronics
 * [Jameco](https://www.jameco.com/) - wholesale electronics
