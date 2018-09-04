@@ -9,6 +9,10 @@ light and sound installation
 
 ## September
 
+### until November 25
+[Mary Corse, A Survey In Light](https://whitney.org/Exhibitions/MaryCorse)  
+[Whitney](https://whitney.org/), Meatpacking District
+
 ### September 5 - October 21  
 [Rafael Lozano-Hemmer, Confirmation Bias](https://bitforms.art/exhibitions/lozano-hemmer-2018)  
 [Bitforms](https://bitforms.art/), LES
@@ -16,6 +20,10 @@ light and sound installation
 ### September 6 - October 20
 [James Clar, The World Never Ends](http://www.janelombardgallery.com/upcoming/)  
 [Jane Lombard](http://www.janelombardgallery.com/), Chelsea
+
+### September 15 - February 16, 2019
+[Nancy Holt](https://www.diaart.org/program/exhibitions-projects/nancy-holt-exhibition)  
+[Dia:Chelsea](https://www.diaart.org/visit/visit/diachelsea-new-york-united-states), Chelsea
 
 ### September 17 - December 17
 [Before Projection: Video Sculpture 1974-1995](http://www.sculpture-center.org/exhibitionsExhibition.htm?id=138969)  
