@@ -13,6 +13,10 @@ light and sound installation
 [Rafael Lozano-Hemmer, Confirmation Bias](https://bitforms.art/exhibitions/lozano-hemmer-2018)  
 [Bitforms](https://bitforms.art/), LES
 
+### September 6 - October 20
+[James Clar, The World Never Ends](http://www.janelombardgallery.com/upcoming/)  
+[Jane Lombard](http://www.janelombardgallery.com/), Chelsea
+
 
 ### September 22-23
 [Maker Faire](https://makerfaire.com/new-york/)   
