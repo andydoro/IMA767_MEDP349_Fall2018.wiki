@@ -17,6 +17,9 @@ light and sound installation
 [James Clar, The World Never Ends](http://www.janelombardgallery.com/upcoming/)  
 [Jane Lombard](http://www.janelombardgallery.com/), Chelsea
 
+### September 17 - December 17
+[Before Projection: Video Sculpture 1974-1995](http://www.sculpture-center.org/exhibitionsExhibition.htm?id=138969)  
+[SculptureCenter](http://www.sculpture-center.org/), Long Island City
 
 ### September 22-23
 [Maker Faire](https://makerfaire.com/new-york/)   
