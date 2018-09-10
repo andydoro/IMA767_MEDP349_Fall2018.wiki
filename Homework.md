@@ -1,3 +1,4 @@
+You must post assignments to the class homework page on the following Tuesday, 11pm before class. This allows me time to review your work.
 
 ## Week 1
 
