@@ -44,6 +44,7 @@ check websites for open days!
 * [Eyebeam](https://www.eyebeam.org/)
 * [New Lab](https://newlab.com/)
 * [Material Connexion](https://www.materialconnexion.com/) - advanced materials library
+* [LES Ecology Center](https://www.lesecologycenter.org/) - E-waste center
 
 ## Test Equipment
 * [multimeter](https://www.adafruit.com/?q=multimeter)
