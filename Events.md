@@ -18,7 +18,7 @@ light and sound installation
 [Bitforms](https://bitforms.art/), LES
 
 ### September 6 - October 20
-[James Clar, The World Never Ends](http://www.janelombardgallery.com/upcoming/)  
+[James Clar, The World Never Ends](http://www.janelombardgallery.com/current/)  
 [Jane Lombard](http://www.janelombardgallery.com/), Chelsea
 
 ### September 15 - February 16, 2019
