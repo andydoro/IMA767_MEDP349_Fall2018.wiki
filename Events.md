@@ -29,6 +29,10 @@ light and sound installation
 [Before Projection: Video Sculpture 1974-1995](http://www.sculpture-center.org/exhibitionsExhibition.htm?id=138969)  
 [SculptureCenter](http://www.sculpture-center.org/), Long Island City
 
+### September 21
+[Indeterminate Forms](https://culturehubnyc.squarespace.com/events/2018/9/7/indeterminate-forms)  
+[CultureHub](http://www.culturehub.org/), NoHo
+
 ### September 22-23
 [Maker Faire](https://makerfaire.com/new-york/)   
 New York Hall of Science, Flushing-Corona Meadows
