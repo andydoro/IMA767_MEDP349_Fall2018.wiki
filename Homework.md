@@ -23,7 +23,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 
 
 ## Week 1
-due 9/11
+### due 9/11
 
 * SIGN UP
   * [create github account](https://github.com/)
