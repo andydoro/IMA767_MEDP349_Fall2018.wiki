@@ -18,9 +18,9 @@ You must post assignments to the class homework page on the **following Tuesday,
   * Create an issue in the [Issues](https://github.com/andydoro/IMA767_MEDP349_Fall2018/issues) section of the class repo. These can be any questions you might be struggling with. Also, take a look at issues posted by your peers and try to answer any that you can. You are also highly encouraged to start a conversation about anything related to the class in the [Issues](https://github.com/andydoro/IMA767_MEDP349_Fall2018/issues) section.
 
 
-
 ### Your Homework 
 
+* Andy - [my work](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/my-new-page)
 
 ## Week 1
 ### due 9/11
