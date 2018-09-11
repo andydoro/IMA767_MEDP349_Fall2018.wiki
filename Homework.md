@@ -31,4 +31,4 @@ You must post assignments to the class homework page on the following Tuesday, 1
 * Andy - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Andy-design-noir-response)
 * Scarlet - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Scarlett's-response)
 * Tanveer - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer's-Response)
-* Laura - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Design-Noir-Response)
+* Laura - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Laura's-Design-Noir-Response)
