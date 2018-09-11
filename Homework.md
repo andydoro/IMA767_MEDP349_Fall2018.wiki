@@ -57,3 +57,4 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Jialing - [my response]()
 * Tanveer - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer's-Response)
 * Mark Carles - [my response](https://github.com/andydoro/ima767_medp349_fall2018/wiki/Mark's-Response)
+* Alessandra Vertrees - [my response](https://github.com/avertrees/Physical-Computing/wiki/Week-1---Design-Noir)
