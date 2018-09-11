@@ -1,1 +1,0 @@
-Girl commits suicide after receiving 20 silent phone calls in a half hour.   cyber bullying apparently.  
