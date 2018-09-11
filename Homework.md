@@ -1,5 +1,27 @@
 You must post assignments to the class homework page on the **following Tuesday, 11pm** before class. Bring your work to class each week and be prepared to talk about it. For each week an assignment is late, 10 points will be deducted from its grade.
 
+## Week 2
+due 9/25
+
+* READ
+  * Bret Victor - [A Brief Rant on the Future of Interaction Design](http://worrydream.com/ABriefRantOnTheFutureOfInteractionDesign/)
+  * [Metro Experimenter's Guide](https://learn.adafruit.com/experimenters-guide-for-metro) - [Intro](https://learn.adafruit.com/experimenters-guide-for-metro/intro) and [CIRC01: Blinking LED](https://learn.adafruit.com/experimenters-guide-for-metro/circ01-intro)
+  * [Ladyada's Learn Arduino](https://learn.adafruit.com/series/ladyadas-learn-arduino) - read them all, #0, #1, and #2
+  * [Arduino Programming Terms and Environments](https://itp.nyu.edu/physcomp/lessons/programming/programming-terms-and-programming-environments/) - intro to the Arduino IDE and basic programming concepts
+
+* WATCH
+  * [Digital Output Video Tutorial](https://vimeo.com/album/2801639/video/86534049)
+
+* TO DO
+  * Follow [CIRC01](https://learn.adafruit.com/experimenters-guide-for-metro/circ01-intro)
+  * Using [Knightrider](https://www.youtube.com/watch?v=oNyXYPhnUIs) as your inspiration, create your own flashing LED pattern using 3 to 8 LEDs, [digitalWrite](https://www.arduino.cc/reference/en/language/functions/digital-io/digitalwrite/) and [delay](https://www.arduino.cc/reference/en/language/functions/time/delay/). [Document your work well](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Documentation-Guidelines) with a video and post your [well-commented code](https://www.arduino.cc/en/Reference/StyleGuide) on Github with a link below.
+  * Create an issue in the [Issues](https://github.com/andydoro/IMA767_MEDP349_Fall2018/issues) section of the class repo. These can be any questions you might be struggling with. Also, take a look at issues posted by your peers and try to answer any that you can. You are also highly encouraged to start a conversation about anything related to the class in the [Issues](https://github.com/andydoro/IMA767_MEDP349_Fall2018/issues) section.
+
+
+
+### Your Homework 
+
+
 ## Week 1
 due 9/11
 
