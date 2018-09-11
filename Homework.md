@@ -1,7 +1,7 @@
 You must post assignments to the class homework page on the **following Tuesday, 11pm** before class. Bring your work to class each week and be prepared to talk about it. For each week an assignment is late, 10 points will be deducted from its grade.
 
 ## Week 2
-due 9/25
+### due 9/25
 
 * READ
   * Bret Victor - [A Brief Rant on the Future of Interaction Design](http://worrydream.com/ABriefRantOnTheFutureOfInteractionDesign/)
