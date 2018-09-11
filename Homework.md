@@ -1,4 +1,3 @@
-You must post assignments to the class homework page on the following Tuesday, 11pm before class. This allows me time to review your work.
 
 ## Week 1
 
@@ -29,7 +28,6 @@ You must post assignments to the class homework page on the following Tuesday, 1
 ### Your Homework
 
 * Andy - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Andy-design-noir-response)
+* [my new link](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/my-new-page) 
 * Scarlet - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Scarlett's-response)
-* Tanveer - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer's-Response)
-* Laura - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Laura's-Design-Noir-Response)
-* Mark Carles - [my response](https://github.com/andydoro/ima767_medp349_Fall2018/wiki/mark's-Design-Noir-response)
+* Jialing - [my response]()
