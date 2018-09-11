@@ -26,7 +26,7 @@ light and sound installation
 [Dia:Chelsea](https://www.diaart.org/visit/visit/diachelsea-new-york-united-states), Chelsea
 
 ### September 17 - December 17
-[Before Projection: Video Sculpture 1974-1995](http://www.sculpture-center.org/exhibitionsExhibition.htm?id=138969)  
+[Before Projection: Video Sculpture 1974-1995](https://www.sculpture-center.org/exhibitions/10507/before-projection-video-sculpture-1974-1995)  
 [SculptureCenter](http://www.sculpture-center.org/), Long Island City
 
 ### September 21
