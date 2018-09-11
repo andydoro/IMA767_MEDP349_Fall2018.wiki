@@ -40,11 +40,11 @@ check websites for open days!
 * [JC Fab Lab](http://jcfablab.com/) - Jersey City
 
 ## Other Relevant Organizations
-* [Pioneer Works](https://pioneerworks.org/)
-* [Eyebeam](https://www.eyebeam.org/)
-* [New Lab](https://newlab.com/)
+* [Pioneer Works](https://pioneerworks.org/) - Red Hook
+* [Eyebeam](https://www.eyebeam.org/) - Bushwick
+* [New Lab](https://newlab.com/) - Brooklyn Navy Yard 
 * [Material Connexion](https://www.materialconnexion.com/) - advanced materials library
-* [LES Ecology Center](https://www.lesecologycenter.org/) - E-waste center
+* [LES Ecology Center](https://www.lesecologycenter.org/) - E-waste center in Gowanus
 
 ## Test Equipment
 * [multimeter](https://www.adafruit.com/?q=multimeter)
