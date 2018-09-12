@@ -3,3 +3,12 @@
 <p>     The idea of  “hertzian space” is something I also found compelling. It’s fascinating to consider that there is physical space occupied by electromagnetic waves, and that the programs we use exist in more than just a virtual sense. I think that understanding how our devices are connected to the physical world could make them seem less “scary.” However, there will always be a level of uncertainty about the future negative consequences technology could create. Shows like Black Mirror exemplify the possible negative outcomes of technology-abuse; loss of privacy, loss of freedom, etc.. Inevitably, though, artificial intelligence will continue to progress and may or may not end humanity as we know it :).
 
 <p>     The section about hacking devices by way of “jailbreaking” was also interesting. It’s so strange that modifying your devices in this way is a taboo... It is also surprisingly illegal. When you buy a device like an iPhone, for example, you don’t technically own the software inside it. It remains the property of Apple thanks to copyright laws. I recently watched a documentary about farmers who were upset that they couldn’t repair their tractors because John Deere wouldn’t allow them access to the embedded software. I think this conflict ties into the reading perfectly because it suggests that we purchase devices but only have true ownership of their physical parts.
+
+
+***
+
+The text definitely feels dated in some ways, given how technology has progressed in the intervening years. 
+
+Hertzian space is definitely fascinating- you might want to read the rest of Design Noir and track down Dunne & Raby's other book, [Hertzian Tales](https://mitpress.mit.edu/books/hertzian-tales). Black Mirror is also great.
+
+The ["Right to Repair"](https://repair.org/) is definitely an issue for many people, including hardware hackers. There has been a general lament that as consumer products have become more complicated they have become more difficult to fix and modify- I'm thinking of radios, cars.... On the other hand, there have been some really interesting hacks for Xboxes and wifi routers. - AD
