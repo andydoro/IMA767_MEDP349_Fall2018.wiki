@@ -1,4 +1,4 @@
-listing of interesting and relevant events and exhibitions
+Listing of interesting and relevant events and exhibitions. You will receive extra credit for art/event/exhibition reviews.
 
 ## Always
 
