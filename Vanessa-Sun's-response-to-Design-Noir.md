@@ -9,3 +9,10 @@ The text goes on to mention how terrorists make bombs out of other products, thu
 <br>
 
 Another disagreement I had with the text was the points of differentiation with art. Design Noir argues that critical design is different from art because it’s made more for discussion and not for consumption. A lot of artwork, though, is not made to be sold but to start a conversation or for discussion purposes. This can probably be said about student artwork, for example. It does not seem like there is as extensive of an intellectual design community as there is in art and other academia. It begs the question of if those have developed over time since the original book’s publication and if not, why is there “knowledge for the sake of knowledge” in other subjects of study but not for design? 
+
+
+***
+
+Interesting. I think you're misinterpreting Dunne & Raby's feelings on subversion of electronics- while they do offer many negative examples in this text they're actually huge proponents of "critical design," and interested in the ways users subvert technology in ways unintended by their corporate designers. 
+
+- AD
