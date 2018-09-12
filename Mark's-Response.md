@@ -11,3 +11,21 @@ Now on to Section 4.  I agree that all design is formed to how the object of des
 For products, it is imperative to optimize and omit useless information and physical space.  Function and Form are two words that come into play.  But now let us think about the inanimate object of mayonaise jar.  I cannot think of a worse vessel for a high viscosity liquid.  It is impossible to get certain amounts of mayo out the jar.  
 
 But it is important to follow the cliches of the past if a product or concept wants success in the market place.  Consumers know not of what they want until you tell them.  And when the first car came out, consumers understood that this is what a car looked like.  The first car invented, I am sure looks a lot different than the latest car revealed to the world.  
+
+
+***
+
+For more on hertzian space track down Dunne & Raby's book [Hertzian Tales](http://www.dunneandraby.co.uk/content/books/399/0).
+
+> I wonder about the different frequencies of light affecting our brain that we do not even comprehend yet. 
+
+This made me think of the recent attacks on US diplomatic workers in Havana and Guangzhou [link](https://www.nytimes.com/2018/09/01/science/sonic-attack-cuba-microwave.html)
+
+> Function and Form are two words that come into play.  But now let us think about the inanimate object of mayonaise jar.  I cannot think of a worse vessel for a high viscosity liquid.  It is impossible to get certain amounts of mayo out the jar.  
+
+The classic example for this is the glass Heinz ketchup bottle. I think a big part of the appeal is actually the ineffectiveness of the design...
+  
+> And when the first car came out, consumers understood that this is what a car looked like.  The first car invented, I am sure looks a lot different than the latest car revealed to the world.  
+
+It's interesting how zeitgeist-y certain types of products, like cars in particular, can be. 
+
