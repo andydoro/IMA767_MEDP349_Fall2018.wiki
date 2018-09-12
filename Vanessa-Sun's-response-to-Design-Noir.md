@@ -13,6 +13,4 @@ Another disagreement I had with the text was the points of differentiation with 
 
 ***
 
-Interesting. I think you're misinterpreting Dunne & Raby's feelings on subversion of electronics- while they do offer many negative examples in this text they're actually huge proponents of "critical design," and interested in the ways users subvert technology in ways unintended by their corporate designers. 
-
-- AD
+Interesting. I think you're misinterpreting Dunne & Raby's feelings on subversion of electronics- while they do offer many negative examples in this text they're actually huge proponents of "critical design," and interested in the ways users subvert technology in ways unintended by their corporate designers. - AD
