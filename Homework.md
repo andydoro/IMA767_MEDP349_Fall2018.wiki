@@ -61,3 +61,4 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Dongni - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Dongni's-Respone)
 * Vanessa Sun - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa-Sun's-response-to-Design-Noir)
 * Gigi - [my response](http://ahnjihye.com/wp-admin/post.php?post=777&action=edit)
+* Laura - [response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Laura's-Design-Noir-Response)
