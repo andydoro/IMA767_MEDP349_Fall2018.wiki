@@ -57,7 +57,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Tanveer - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer's-Response)
 * Mark Carles - [my response](https://github.com/andydoro/ima767_medp349_fall2018/wiki/Mark's-Response)
 * Alessandra Vertrees - [my response](https://github.com/avertrees/Physical-Computing/wiki/Week-1---Design-Noir)
-* Dongni - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Dongni's-Respone)
+* Dongni - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Dongni's-Response-Design-Noir)
 * Vanessa Sun - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa-Sun's-response-to-Design-Noir)
 * Gigi - [my response](http://ahnjihye.com/design-noir-response/)
 * Laura - [response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Laura's-Design-Noir-Response)
