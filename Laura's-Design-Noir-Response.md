@@ -9,6 +9,6 @@
 
 The text definitely feels dated in some ways, given how technology has progressed in the intervening years. 
 
-Hertzian space is definitely fascinating- you might want to read the rest of Design Noir and track down Dunne & Raby's other book, [Hertzian Tales](https://mitpress.mit.edu/books/hertzian-tales). Black Mirror is also great.
+Hertzian space is definitely fascinating- you might want to read the rest of Design Noir and track down one of Dunne & Raby's other books, [Hertzian Tales](https://mitpress.mit.edu/books/hertzian-tales). Black Mirror is also great.
 
 The ["Right to Repair"](https://repair.org/) is definitely an issue for many people, including hardware hackers. There has been a general lament that as consumer products have become more complicated they have become more difficult to fix and modify- I'm thinking of radios, cars.... On the other hand, there have been some really interesting hacks for Xboxes and wifi routers. - AD
