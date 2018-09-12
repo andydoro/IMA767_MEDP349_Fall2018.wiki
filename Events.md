@@ -21,9 +21,16 @@ light and sound installation
 [James Clar, The World Never Ends](http://www.janelombardgallery.com/current/)  
 [Jane Lombard](http://www.janelombardgallery.com/), Chelsea
 
+### September 13
+[NY Primary Election](https://www.elections.ny.gov/)
+
 ### September 15 - February 16, 2019
 [Nancy Holt](https://www.diaart.org/program/exhibitions-projects/nancy-holt-exhibition)  
 [Dia:Chelsea](https://www.diaart.org/visit/visit/diachelsea-new-york-united-states), Chelsea
+
+### September 16, 7pm
+[Phase Shift](https://knockdown.center/event/sunday-service-pamela-liou-presents-devin-curry-kristen-garris-fei-liu-katrina-reid-hellyn-teng-madeline-wilcox/)  
+[Knockdown Center](https://knockdown.center/), Ridgewood
 
 ### September 17 - December 17
 [Before Projection: Video Sculpture 1974-1995](https://www.sculpture-center.org/exhibitions/10507/before-projection-video-sculpture-1974-1995)  
@@ -41,3 +48,8 @@ New York Hall of Science, Flushing-Corona Meadows
 [Red Hook Regatta](https://pioneerworks.org/red-hook-regatta-2018/)  
 Valentino Pier, Red Hook   
 DIY remote control boat race
+
+## November 
+
+### November 6
+[General Election](https://www.elections.ny.gov/)
