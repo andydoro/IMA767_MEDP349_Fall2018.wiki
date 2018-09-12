@@ -52,7 +52,6 @@ You must post assignments to the class homework page on the **following Tuesday,
 
 ### Your Homework
 
-* Andy - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Andy-design-noir-response)
 * Scarlet - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Scarlett's-response)
 * Jialing - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Jialing's-response)
 * Tanveer - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer's-Response)
