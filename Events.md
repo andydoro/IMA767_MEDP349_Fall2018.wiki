@@ -50,7 +50,7 @@ interactive soundwalk
 [Photoville](http://photoville.com/)  
 Dumbo
 
-### September 21
+### September 21, 8-10pm
 [Indeterminate Forms](https://culturehubnyc.squarespace.com/events/2018/9/7/indeterminate-forms)  
 [CultureHub](http://www.culturehub.org/), NoHo
 
