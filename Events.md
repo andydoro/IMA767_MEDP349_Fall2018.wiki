@@ -1,4 +1,4 @@
-Listing of interesting and relevant events and exhibitions. You will receive extra credit for art/event/exhibition reviews.
+Listing of interesting and relevant events and exhibitions. You will receive extra credit for art / event / exhibition reviews.
 
 ## Always
 
@@ -28,6 +28,11 @@ light and sound installation
 
 ### September 13
 [NY Primary Election](https://www.elections.ny.gov/)
+
+### September 15 - unknown
+[Walkie Talkie Dream Garden](http://dafna.info/walkie-talkie-dream-garden_project/)  
+Williamsburg waterfront  
+interactive soundwalk
 
 ### September 15 - February 16, 2019
 [Nancy Holt](https://www.diaart.org/program/exhibitions-projects/nancy-holt-exhibition)  
