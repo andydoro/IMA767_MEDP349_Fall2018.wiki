@@ -36,6 +36,10 @@ light and sound installation
 [Before Projection: Video Sculpture 1974-1995](https://www.sculpture-center.org/exhibitions/10507/before-projection-video-sculpture-1974-1995)  
 [SculptureCenter](http://www.sculpture-center.org/), Long Island City
 
+### September 20-23
+[Photoville](http://photoville.com/)  
+Dumbo
+
 ### September 21
 [Indeterminate Forms](https://culturehubnyc.squarespace.com/events/2018/9/7/indeterminate-forms)  
 [CultureHub](http://www.culturehub.org/), NoHo
