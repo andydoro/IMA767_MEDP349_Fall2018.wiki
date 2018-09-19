@@ -62,3 +62,4 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Gigi - [my response](http://ahnjihye.com/design-noir-response/)
 * Laura - [response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Laura's-Design-Noir-Response)
 * Amy - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Amy-Response-to-Design-Noir)
+* Sara - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Meet-Me-In-The-Herztian-Space)
