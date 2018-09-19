@@ -22,6 +22,10 @@ light and sound installation
 [Rafael Lozano-Hemmer, Confirmation Bias](https://bitforms.art/exhibitions/lozano-hemmer-2018)  
 [Bitforms](https://bitforms.art/), LES
 
+### September 6 - October 13
+[Urs Fischer, Play](https://gagosian.com/exhibitions/2018/urs-fischer-play/)  
+Gagosian, Chelsea
+
 ### September 6 - October 20
 [James Clar, The World Never Ends](http://www.janelombardgallery.com/current/)  
 [Jane Lombard](http://www.janelombardgallery.com/), Chelsea
