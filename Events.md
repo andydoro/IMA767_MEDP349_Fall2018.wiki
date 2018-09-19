@@ -46,6 +46,10 @@ interactive soundwalk
 [Before Projection: Video Sculpture 1974-1995](https://www.sculpture-center.org/exhibitions/10507/before-projection-video-sculpture-1974-1995)  
 [SculptureCenter](http://www.sculpture-center.org/), Long Island City
 
+### September 18 - March 31, 2019
+[Everything is Connected: Art & Conspiracy](https://www.metmuseum.org/exhibitions/listings/2018/everything-is-connected-art-and-conspiracy)  
+Met Breuer, UES
+
 ### September 20-23
 [Photoville](http://photoville.com/)  
 Dumbo
