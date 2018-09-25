@@ -1,5 +1,18 @@
 You must post assignments to the class homework page on the **following Tuesday, 11pm** before class. Bring your work to class each week and be prepared to talk about it. For each week an assignment is late, 10 points will be deducted from its grade. If you are submitting homework late, let me know by email.
 
+## Week 3
+### due 10/2
+
+* READ:
+  * [Making Interactive Art: Set the Stage, Then Shut Up and Listen](http://www.tigoe.com/blog/category/physicalcomputing/405/)
+  * [State Change Detection](https://www.arduino.cc/en/Tutorial/StateChangeDetection)
+  * [Analog Input](https://itp.nyu.edu/physcomp/lessons/microcontrollers/analog-input/)
+  * [Analog Read Serial](https://www.arduino.cc/en/Tutorial/AnalogReadSerial)
+
+* TO DO:
+  * think about what you want to do for your Halloween costume. the costume must use electronics (but not necessarily use an Arduino). a wearable electronics project poses certain design constraints, such as a portable power supply. be prepared to discuss your idea in class next week.
+  * create a project on the Arduino that responds to user input - **bring in your projects!**
+
 ## Week 2
 ### due 9/25
 
