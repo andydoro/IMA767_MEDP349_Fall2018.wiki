@@ -15,6 +15,9 @@ You must post assignments to the class homework page on the **following Tuesday,
   * think about what you want to do for your Halloween costume. the costume must use electronics (but not necessarily use an Arduino). a wearable electronics project poses certain design constraints, such as a portable power supply. the circuit also has to be flexible and sturdy enough to withstand moving around. consider some lighting technologies like [EL-wire](https://www.adafruit.com/category/50) or [some tips here](https://learn.adafruit.com/lets-put-leds-in-things). be prepared to discuss your idea in class next week.
   * create a project on the Arduino that responds to user input - **bring in your projects!**
 
+### Your Homework 
+
+
 ## Week 2
 ### due 9/25
 
