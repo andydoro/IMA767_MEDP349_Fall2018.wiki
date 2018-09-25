@@ -81,3 +81,9 @@ MOMA & PS1, Midtown & LIC
 
 ### November 6
 [General Election](https://www.elections.ny.gov/)
+
+## December
+
+### December
+[Dyker Lights](http://www.newyorkertips.com/dyker-heights/)  
+Dyker Heights, Brooklyn
