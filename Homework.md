@@ -41,7 +41,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 
 * Andy - [my work](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/my-new-page)
 * Tanveer - [Tanveer](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/KnightRider-(Tanveer-))
-* Jialing - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/LEDs-Blinking)
+* Jialing - [LEDs Blink](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/LEDs-Blinking)
 
 ## Week 1
 ### due 9/11
