@@ -1,7 +1,9 @@
 # Knight Rider Arduino-LED Program
 
 ## What It Is
+
 I programmed a series of 8 LED's to individually turn on and then turn off.
+[Here's the code.](https://github.com/avertrees/Physical-Computing/blob/master/hw2.ino)
 
 Here's a pic of a draft I made in TinkerCAD.
 
@@ -12,15 +14,15 @@ I used TinkerCAD to sketch out the breadboard and the code for this assignment e
 
 I immediately realized two problems when I sat down to prototype this assignment.
 1. Our Arduino kit only came with 5 LEDs 
-2. Our Arduino kit did not come with 560 ohm resistors. 
+2. Our Arduino kit did not come with 560-ohm resistors. 
 
 
 ![Materials](https://lh3.googleusercontent.com/MXRd7bMyCLg-wFSlrPmI0ipZrqrWpk35la0WuEDWmAXI-8FgQEeNJYaWiqN-AIhpL3PcW4mkAYLAbX-xEupoDJs9UqCQAjGKp-MBiPN2YVAQtLr29sSEl7V45hDGa56YKzsxQ9YvhacexqKobangZyXUZy7alAAx93kNBCNdSn_mZOy5jbbOK_PtZUVRplJZ_0-97Rh2I5_W2zbmQb37rjRgkNsUV7g-FAeo3ZbnfWyLq1gh3CixsEdChKGjWuy8lfIOWlzoM_vix-GEq_KnWVwJQGSkwFy2f4268bEhxC_XF71df_kUznc0MEuHhGd3rsJU8Nto49mMLF1ZthsNKvY7efrayamfyUAaJ1fAmyK6bgi6N6pK6I62RoNkkux1z1JtEEyCizFBgjJvOX6E0jNYF1Kj-RZwUjbWBiEWqSdPqYNwGAF7OJg4E6IUgc1WydQ60BVSIKCA9e6mDSql1xHgufazkpl7U3IOizsYHDz3Ql0eAdUaI0cw0XRxWThfTYR5Z1Mi1jmHB5g3ehOmb5d-9gnCmrJ1RLCVdlItXgmLnoHXLH61y0pnZYVPw3cR85YdZVLPoUTZFVKiZ2CN8ab_7hITAzPmqUxj9q3yOj-M5fHMCIryF2vFUt3LK_iX=w994-h1324-no)
 
-I was upstate when I started prototyping this, so I was stuck with my 5 LED's and lack of 560 resistors. 
+I was upstate when I started prototyping this, so I was stuck with my 5 LEDs and lack of 560 resistors. 
 So, I had to get creative. 
 
-The images I have here are from the modification of my original code and circuit, since I had to use 5 LEDs instead of 8. 
+The images I have here are from the modification of my original code and circuit since I had to use 5 LEDs instead of 8. 
 
 I also had think what I knew about circuits from high school physics. I remembered that resistance could be added in a series circuit. The problem I faced was that I had absolutely no idea how to apply this in real life. 
 
@@ -37,7 +39,7 @@ When I got home on Sunday, I found a few more red LEDs that my dad had laying ar
 
 After I finished that, I got trapped into Knight Rider's crazy theme song and tried recreating it in Arduino for a piezo buzzer...
 
-I wish I could say that I accomplished my goal, but saddly I didn't.
+I wish I could say that I accomplished my goal, but sadly I didn't.
 
 [Attempt.](https://photos.google.com/photo/AF1QipM7JjU3iX8OyZZuBFmlZHvjfmtoU6ipsfi3F1pI)
 
