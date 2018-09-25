@@ -37,7 +37,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 ### Your Homework 
 
 * Andy - [my work](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/my-new-page)
-
+* Tanveer - [Tanveer](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/KnightRider-(Tanveer-)
 ## Week 1
 ### due 9/11
 
