@@ -10,7 +10,8 @@ You must post assignments to the class homework page on the **following Tuesday,
   * [Analog Read Serial](https://www.arduino.cc/en/Tutorial/AnalogReadSerial)
 
 * TO DO:
-  * Follow [CIRC07](https://learn.adafruit.com/experimenters-guide-for-metro/circ07-intro) and [CIRC08](https://learn.adafruit.com/experimenters-guide-for-metro/circ08-intro)
+  * Follow [CIRC07](https://learn.adafruit.com/experimenters-guide-for-metro/circ07-intro) and [CIRC08](https://learn.adafruit.com/experimenters-guide-for-metro/circ08-intro) to understand digital inputs and analog inputs.
+  * Make sure you understand the Serial Monitor by following [Analog Read Serial tutorial](https://www.arduino.cc/en/Tutorial/AnalogReadSerial)
   * think about what you want to do for your Halloween costume. the costume must use electronics (but not necessarily use an Arduino). a wearable electronics project poses certain design constraints, such as a portable power supply. be prepared to discuss your idea in class next week.
   * create a project on the Arduino that responds to user input - **bring in your projects!**
 
