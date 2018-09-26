@@ -50,7 +50,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Amy - [LED twinkle](https://github.com/AMJ00/twinkle/wiki/Twinkle-wiki)
 * Atimu - [Knightrider LEDs](https://github.com/Atimu/Knightrider.ino/blob/master/Knightrider.ino.ino)
         - [Hello World](https://gist.github.com/Atimu/da1fc1e11267670a40b3fbfcdaf93cec)
-
+* Mark Carles - [Knightriding homework](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/mark-knightriding)
 
 ## Week 1
 ### due 9/11
