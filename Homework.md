@@ -43,7 +43,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Tanveer - [Tanveer](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/KnightRider-(Tanveer-))
 * Jialing - [LEDs Blink](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/LEDs-Blinking)
 * Laura - [Laura's HW](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Laura's-Blink-Project)
-* Dongni - [Dongni' HW] (https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Dongni--LED-Blinking)
+* Dongni - [Dongni' HW](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Dongni--LED-Blinking)
 
 ## Week 1
 ### due 9/11
