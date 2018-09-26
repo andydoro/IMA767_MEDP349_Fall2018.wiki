@@ -44,7 +44,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Jialing - [LEDs Blink](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/LEDs-Blinking)
 * Laura - [Laura's HW](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Laura's-Blink-Project)
 * Dongni - [Dongni' HW](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Dongni--LED-Blinking)
-* Sara - [Video](https://youtu.be/fe0jeyqTkyM), [code](https://gist.github.com/sdaless/ae12dae7a6bf4d204dd2ddb3437d238b).
+* Sara - [Homework 2](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Sara-D.-Homework-%232:-LED-Blinking)
 * Vanessa - [My work](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa-Sun's-HW)
 
 ## Week 1
