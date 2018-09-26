@@ -1,5 +1,6 @@
 <p> <i>GIF of my LEDs:</i> </p>
-http://fmundergrad.hunter.cuny.edu/~cortesl/arduino/arudinoindex.html
+
+http://fmundergrad.hunter.cuny.edu/~cortesl/arduino/arudinoindex.html  
 
 <br>
 <p> <i>Source Code: </i></p>
