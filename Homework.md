@@ -46,7 +46,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Dongni - [Dongni' HW](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Dongni--LED-Blinking)
 * Sara - [Homework 2](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Sara-D.-Homework-%232:-LED-Blinking)
 * Vanessa - [My work](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa-Sun's-HW)
-* Gigi - [led homework](https://github.com/andydoro/IMA767_MEDP349_Fall2018.wiki.git)
+* Gigi - [LED homework](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Gigi-LED-homework)
 
 ## Week 1
 ### due 9/11
