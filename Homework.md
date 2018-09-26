@@ -39,7 +39,6 @@ You must post assignments to the class homework page on the **following Tuesday,
 
 ### Your Homework 
 
-* Andy - [my work](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/my-new-page)
 * Tanveer - [Tanveer](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/KnightRider-(Tanveer-))
 * Jialing - [LEDs Blink](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/LEDs-Blinking)
 * Laura - [Laura's HW](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Laura's-Blink-Project)
@@ -47,6 +46,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Sara - [Homework 2](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Sara-D.-Homework-%232:-LED-Blinking)
 * Vanessa - [My work](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa-Sun's-HW)
 * Gigi - [LED homework](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Gigi-LED-homework)
+* Scarlett - [Knightrider](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Scarlett-knightrider)
 
 ## Week 1
 ### due 9/11
