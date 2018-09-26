@@ -47,7 +47,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Vanessa - [My work](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa-Sun's-HW)
 * Gigi - [LED homework](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Gigi-LED-homework)
 * Scarlett - [Knightrider](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Scarlett-knightrider)
-* Amy - [LED twinkle](https://github.com/AMJ00/twinkle)
+* Amy - [LED twinkle](https://github.com/AMJ00/twinkle/wiki/Twinkle-wiki)
 
 ## Week 1
 ### due 9/11
