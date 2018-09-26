@@ -45,6 +45,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Laura - [Laura's HW](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Laura's-Blink-Project)
 * Dongni - [Dongni' HW](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Dongni--LED-Blinking)
 * Sara - [Video](https://youtu.be/fe0jeyqTkyM), [code].
+* Vanessa - [My work](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa-Sun's-HW)
 
 ## Week 1
 ### due 9/11
