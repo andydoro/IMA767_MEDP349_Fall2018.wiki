@@ -1,5 +1,5 @@
 
-`*/
+```*/
 
 
 // the setup function runs once when you press reset or power the board
@@ -18,6 +18,6 @@ void loop() {
   delay(1000);                       // wait for a second
   digitalWrite(8, HIGH);
   delay (1000); 
-  digitalWrite(8, LOW);`
+  digitalWrite(8, LOW);```
 
 Video: https://youtu.be/DJ35V4zLWCc
