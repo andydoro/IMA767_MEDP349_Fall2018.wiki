@@ -52,7 +52,6 @@ You must post assignments to the class homework page on the **following Tuesday,
         - [Hello World](https://gist.github.com/Atimu/da1fc1e11267670a40b3fbfcdaf93cec)
 * Mark Carles - [Knightriding homework](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/mark-knightriding)
 * Alessandra Vertrees - [Knightrider Homework](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Alessandra's-Homework-2)
-[this is a new page](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/this-is-a-new-page)
 * Edward - [knightrider piece](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/knight-rider-piece)
 ## Week 1
 ### due 9/11
