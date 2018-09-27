@@ -66,6 +66,10 @@ Dumbo
 [Maker Faire](https://makerfaire.com/new-york/)   
 New York Hall of Science, Flushing-Corona Meadows
 
+### September 28 - April 14, 2019
+[Programmed: Rules, Codes, and Choreographies in Art, 1965–2018](https://whitney.org/exhibitions/programmed)  
+[Whitney Museum](https://whitney.org/), Meatpacking District
+
 ### September 29, 1-5pm
 [Red Hook Regatta](https://pioneerworks.org/red-hook-regatta-2018/)  
 Valentino Pier, Red Hook   
