@@ -3,7 +3,11 @@ You must post assignments to the class homework page on the **following Tuesday,
 ## Week 4
 ### due 10/9
 
-assignment TK
+* READ Blum Ch. 6 on USB and Serial Communication & Ch. 7 on shift registers
+* BUILD: [CIRC05: 8 More LEDs](https://learn.adafruit.com/experimenters-guide-for-metro/circ05-intro)
+  * Recreate this shift register circuit using your '595 shift register chip from your Arduino kit. **BE CAREFUL. A lot of ICs look very similar- your kit also contains other ICs which look very similar. Check the markings on the chip.** 
+  * Alter the code to create an interesting pattern.
+  * Keep working on your Halloween costume!
 
 
 ### Your Homework 
