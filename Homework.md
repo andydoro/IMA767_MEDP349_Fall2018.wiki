@@ -1,5 +1,12 @@
 You must post assignments to the class homework page on the **following Tuesday, 11pm** before class. Bring your work to class each week and be prepared to talk about it. For each week an assignment is late, 10 points will be deducted from its grade. If you are submitting homework late, let me know by email.
 
+## Week 4
+### due 10/9
+
+* BUILD: [CIRC05: 8 More LEDs](https://learn.adafruit.com/experimenters-guide-for-metro/circ05-intro)
+  * Recreate this shift register circuit using your '595 chip from your Arduino kit. **BE CAREFUL. A lot of ICs look very similar- check the markings on the chip.** Show this with a video.
+  * Try altering the code to create an interesting pattern.
+
 ## Week 3
 ### due 10/2
 
