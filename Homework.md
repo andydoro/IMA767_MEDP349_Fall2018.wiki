@@ -4,7 +4,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 ### due 10/9
 
 * BUILD: [CIRC05: 8 More LEDs](https://learn.adafruit.com/experimenters-guide-for-metro/circ05-intro)
-  * Recreate this shift register circuit using your '595 chip from your Arduino kit. **BE CAREFUL. A lot of ICs look very similar- your kit also contains a Darlington array IC which looks the same. Check the markings on the chip.** Show this with a video.
+  * Recreate this shift register circuit using your '595 shift register chip from your Arduino kit. **BE CAREFUL. A lot of ICs look very similar- your kit also contains a Darlington array IC which looks very similar. Check the markings on the chip.** Show this with a video.
   * Try altering the code to create an interesting pattern.
 
 ### Your Homework 
