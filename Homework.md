@@ -7,6 +7,9 @@ You must post assignments to the class homework page on the **following Tuesday,
   * Recreate this shift register circuit using your '595 chip from your Arduino kit. **BE CAREFUL. A lot of ICs look very similar- check the markings on the chip.** Show this with a video.
   * Try altering the code to create an interesting pattern.
 
+### Your Homework 
+* 
+
 ## Week 3
 ### due 10/2
 
@@ -23,7 +26,7 @@ You must post assignments to the class homework page on the **following Tuesday,
   * Create a project on the Arduino that responds to user input - **bring in your projects!**
 
 ### Your Homework 
-
+* 
 
 ## Week 2
 ### due 9/25
