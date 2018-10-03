@@ -32,6 +32,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Laura - [Solar-Triggered Rick-Roll Piezo Buzzer](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Solar-Triggered-RickRoll)
 * Vanessa - [Warning Alarm](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa-Sun---Warning-Alarm)
 * Sara - [A Really Basic Button-Activated Blink™](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Sara-D.-Homework-%233:-Button-Activated-Blink!)
+* Alessandra - [Rlly-Bad-Attempt-At-Analog-Control-RGB-LED]https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Alessandra's-Homework-3
 
 ## Week 2
 ### due 9/25
