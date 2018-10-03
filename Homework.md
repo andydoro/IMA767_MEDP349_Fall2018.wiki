@@ -33,8 +33,8 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Vanessa - [Warning Alarm](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa-Sun---Warning-Alarm)
 * Sara - [A Really Basic Button-Activated Blink™](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Sara-D.-Homework-%233:-Button-Activated-Blink!)
 * Alessandra - [Rlly-Bad-Attempt-At-Analog-Control-RGB-LED](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Alessandra's-Homework-3)
-* Gigi - 
-(https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/LED-with-Joystick)
+* Gigi - [LED With Joystick)
+(https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/LED-With-Joystick)
 
 ## Week 2
 ### due 9/25
