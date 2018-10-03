@@ -6,7 +6,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 * READ Blum Ch. 6 on USB and Serial Communication & Ch. 7 on shift registers
 * BUILD: [CIRC05: 8 More LEDs](https://learn.adafruit.com/experimenters-guide-for-metro/circ05-intro)
   * Recreate this shift register circuit using your '595 shift register chip from your Arduino kit. **BE CAREFUL. A lot of ICs look very similar- your kit also contains other ICs which look very similar. Check the markings on the chip.** 
-  * Alter the code to create an interesting pattern.
+  * Alter the code to create an interesting pattern. If you want, try using the shift register to control the 7-segment display that came with your Arduino kit. Look through the [Elegoo documentation](https://www.elegoo.com/tutorial/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2018.09.20.zip) to check the pinouts.
   * Keep working on your Halloween costume!
 
 
