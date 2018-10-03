@@ -29,7 +29,7 @@ You must post assignments to the class homework page on the **following Tuesday,
   * Create a project on the Arduino that responds to user input - **bring in your projects!**
 
 ### Your Homework 
-* 
+* Laura - [Solar-Triggered Rick-Roll Piezo Buzzer](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Solar-Triggered-RickRoll)
 
 ## Week 2
 ### due 9/25
