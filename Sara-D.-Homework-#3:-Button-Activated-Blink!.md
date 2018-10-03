@@ -1,6 +1,7 @@
 [VIDEO DEMO](https://youtu.be/K5RkyONn0xM)
 
-`//Sara's button blink
+```
+//Sara's button blink
 
 const int buttonPin1 = 34;     
 const int buttonPin2 = 40;
@@ -44,4 +45,4 @@ void loop() {
     digitalWrite(ledPin2, LOW);    // turn the LED off by making the voltage LOW
     delay(700);
   }
-}`
+}
