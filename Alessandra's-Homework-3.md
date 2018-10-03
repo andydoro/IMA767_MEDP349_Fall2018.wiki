@@ -10,8 +10,10 @@ Basically. This is what I did.
 This assignment was a little difficult for me. I wanted to use multiple potentiometers to change the RGB values of an RGB LED but came across a few issues. Luckily my boyfriend was able to help me debug my circuit a little bit but he still had no idea what was wrong. If I had a potentiometer it would have been a lot easier, so I will likely invest in one soon. But I was wondering if we could review how to use a micrometer with our assignments? 
 
 ## Halloween Costume
-Something like this?!!!!
+
 ![?](https://www.artificeclothing.com/em/shop/ProdImages/stync5.jpg))
+
+Something like this?!!!!
 
 Thinking of doing some weird space-tron-cyborg bodysuit / jacket combo.
 
