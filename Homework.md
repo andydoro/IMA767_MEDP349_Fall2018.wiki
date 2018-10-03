@@ -31,6 +31,8 @@ You must post assignments to the class homework page on the **following Tuesday,
 ### Your Homework 
 * Laura - [Solar-Triggered Rick-Roll Piezo Buzzer](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Solar-Triggered-RickRoll)
 
+* Vanessa - [Warning Alarm](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa-Sun---Warning-Alarm)
+
 ## Week 2
 ### due 9/25
 
