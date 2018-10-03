@@ -19,6 +19,7 @@ void loop() {
   digitalWrite(8, HIGH);
   delay (1000); 
   digitalWrite(8, LOW);
+}
 ```   
 
 Video: https://youtu.be/DJ35V4zLWCc
