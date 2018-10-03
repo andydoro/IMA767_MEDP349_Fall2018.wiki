@@ -36,6 +36,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Gigi - [LED With Joystick](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/LED-With-Joystick)
 * Jialing - [LED with button](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Jialing's-hw)
 * Atimu - [Button-Activated Color-Changing LED](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Button-Activated-Color-Changing-LED)
+*Tanveer-[Sensor Based Buzzer] (https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Interactive-Homework)
 
 ## Week 2
 ### due 9/25
