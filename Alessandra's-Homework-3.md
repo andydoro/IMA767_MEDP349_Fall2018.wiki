@@ -8,3 +8,5 @@ Something like this?!!!!
 [idk](http://zite.muchila.com/data/images/Codengine__9c1ed0fecf289d25eaa097f8a9b0d207.jpg)
 
 Thinking of doing some weird space-tron-cyborg bodysuit / jacket combo.
+
+> nice work. you need to move the section where you divide the `sensorPin` values AFTER you read them. read the values, then divide by 4. then use for `analogWrite`. there's sort of super fancy version of a [color dialer here](https://learn.adafruit.com/rgb-hsv-neopixel-dialer)
