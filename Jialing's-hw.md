@@ -5,5 +5,9 @@ Below are links to my code and video.
 
 [video](https://www.youtube.com/watch?v=eDyU-lLzzmQ)
 
-> if you save this file as a "*.ino" it'll format it as code and will be easier to read. you could also use markdown to indicate this is code. - AD
+> if you save this file as a "*.ino" it'll format it as code and will be easier to read. you could also use markdown to indicate this is code. 
+
+to do what you're describing you need a variable to keep track of the "state."
+
+- AD
 
