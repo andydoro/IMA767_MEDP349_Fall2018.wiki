@@ -4,3 +4,6 @@ Below are links to my code and video.
 [code](https://github.com/jialzzz417/LED-with-button/blob/master/.gitignore/.gitignore)
 
 [video](https://www.youtube.com/watch?v=eDyU-lLzzmQ)
+
+> if you save this file as a "*.ino" it'll format it as code and will be easier to read. you could also use markdown to indicate this is code. - AD
+
