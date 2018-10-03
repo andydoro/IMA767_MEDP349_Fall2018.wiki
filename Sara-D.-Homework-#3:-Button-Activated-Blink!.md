@@ -2,7 +2,7 @@
 
 ![A picture of Arduino code schematics](https://imgur.com/a/MJ3llsl)
 
-```
+```arduino
 //Sara's button blink
 
 const int buttonPin1 = 34;     
