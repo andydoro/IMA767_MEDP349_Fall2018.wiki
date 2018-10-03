@@ -1,6 +1,6 @@
 [VIDEO DEMO](https://youtu.be/K5RkyONn0xM)
 
-<iframe src="https://drive.google.com/file/d/1BBR4Uf557VeNRwchES3L-5L-XKfgKYKl/preview" width="640" height="480"></iframe>
+![A picture of Arduino code schematics](https://drive.google.com/file/d/1BBR4Uf557VeNRwchES3L-5L-XKfgKYKl/view)
 
 ```
 //Sara's button blink
