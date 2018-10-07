@@ -13,6 +13,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 
 ### Your Homework 
 * Gigi - [7-segment Display with 595 Shift Register Chip](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/7-segment-Display-with-595-Shift-Register-Chip)
+* Tanveer - [Shift Register HW](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer:-Shift-Register)
 
 ## Week 3
 ### due 10/2
