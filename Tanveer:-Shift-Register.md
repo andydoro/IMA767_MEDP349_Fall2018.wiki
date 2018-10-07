@@ -23,3 +23,5 @@ I followed the Elegoo documentation for the segment display and I used the wirin
 
 ## Conclusions
 
+The next steps that I can take are trying out the 4 digit display and extending the circuit. 
+The primary difficulty was connecting the shift register, and making sure the wiring was correct. I had to double-check using the diagram provided by Elegoo. 
