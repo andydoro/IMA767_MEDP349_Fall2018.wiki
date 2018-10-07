@@ -37,7 +37,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Gigi - [LED with Joystick](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/LED-with-Joystick)
 * Jialing - [LED with button](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Jialing's-hw)
 * Atimu - [Button-Activated Color-Changing LED](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Button-Activated-Color-Changing-LED)
-* Tanveer- [Sensor Based Buzzer](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Interactive-Homework)
+* Tanveer- [Sensor Based Buzzer](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer:-Interactive-Homework)
 * Mark Carles- [AnalogDigital Conversion](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/ADC)
 ## Week 2
 ### due 9/25
@@ -60,7 +60,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 
 ### Your Homework 
 
-* Tanveer - [Tanveer](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/KnightRider-(Tanveer-))
+* Tanveer - [Tanveer](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer:-KnightRider)
 * Jialing - [LEDs Blink](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/LEDs-Blinking)
 * Laura - [Laura's HW](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Laura's-Blink-Project)
 * Dongni - [Dongni' HW](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Dongni--LED-Blinking)
@@ -105,7 +105,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 
 * Scarlet - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Scarlett's-response)
 * Jialing - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Jialing's-response)
-* Tanveer - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer's-Response)
+* Tanveer - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer:-Design-Noir)
 * Mark Carles - [my response](https://github.com/andydoro/ima767_medp349_fall2018/wiki/Mark's-Response)
 * Alessandra Vertrees - [my response](https://github.com/avertrees/Physical-Computing/wiki/Week-1---Design-Noir)
 * Dongni - [my response](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Dongni's-Response-Design-Noir)
