@@ -19,6 +19,8 @@ the resistors are in between the shift register to control the circuit.
 
 I followed the Elegoo documentation for the segment display and I used the wiring to connect the shift register and the segment display.
 
+Here is the wiring diagram:
+https://imgur.com/a/mCctIhB
 
 
 ## Conclusions
