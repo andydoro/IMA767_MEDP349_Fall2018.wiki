@@ -14,6 +14,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 ### Your Homework 
 * Gigi - [7-segment Display with 595 Shift Register Chip](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/7-segment-Display-with-595-Shift-Register-Chip)
 * Tanveer - [Shift Register HW](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer:-Shift-Register)
+* Edward - [Shift Register](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/shift-register-eddy)
 
 ## Week 3
 ### due 10/2
@@ -40,6 +41,8 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Atimu - [Button-Activated Color-Changing LED](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Button-Activated-Color-Changing-LED)
 * Tanveer- [Sensor Based Buzzer](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer:-Interactive-Homework)
 * Mark Carles- [AnalogDigital Conversion](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/ADC)
+
+
 ## Week 2
 ### due 9/25
 
