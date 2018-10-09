@@ -91,3 +91,7 @@ MOMA & PS1, Midtown & LIC
 ### December
 [Dyker Lights](http://www.newyorkertips.com/dyker-heights/)  
 Dyker Heights, Brooklyn
+
+### December 1
+[Tech Zine Fair](http://techzinefair.org/)  
+[School for Poetic Computation](http://sfpc.io/), West Village
