@@ -42,6 +42,8 @@ check websites for open days!
 ## Other Relevant Organizations
 * [Pioneer Works](https://pioneerworks.org/) - Red Hook
 * [Eyebeam](https://www.eyebeam.org/) - Bushwick
+* [School for Poetic Computation](http://sfpc.io/), West Village
+* [Babycastles](https://babycastles.com/), W 14th St.
 * [New Lab](https://newlab.com/) - Brooklyn Navy Yard 
 * [Material Connexion](https://www.materialconnexion.com/) - advanced materials library
 * [LES Ecology Center](https://www.lesecologycenter.org/) - E-waste center in Gowanus
