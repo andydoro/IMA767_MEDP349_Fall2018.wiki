@@ -14,6 +14,8 @@ As I usually do, I ran into a few snags with the other materials required for th
 
 The importance of following the directions of the Adafruit tutorial for this project can't be overstated.  Once I was plugging in the wires from the IC to the LEDs, I found myself checking, double-checking, and triple-checking what was connecting where.  One thing I found really helpful, though, was using a small pair of tweezers to help plug things into place once there were too many wires for my fingers to wiggle through.  I'd like to think the tweezers kept me sane.
 
+
+### In Case The Gist Link Doesn't Work...
 ```
 //oh man that's a lot of code™
 //A program that lights up each row of LED lights sequentially 
