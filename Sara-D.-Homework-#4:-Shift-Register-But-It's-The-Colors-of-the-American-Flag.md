@@ -4,7 +4,7 @@
 
 ### Concept
 
-The second I saw the diagrams for the [https://learn.adafruit.com/experimenters-guide-for-metro/circ05-intro](8 More LEDs) project on Adafruit.com, I figured I had my work cut out for me.  Even when taking inventory of the materials needed, I lacked all the red LED lights the project needed.  That's where the tacky-but-cute idea of doing the colors of the American flag came in.  
+The second I saw the diagrams for the [8 More LEDs](https://learn.adafruit.com/experimenters-guide-for-metro/circ05-intro) project on Adafruit.com, I figured I had my work cut out for me.  Even when taking inventory of the materials needed, I lacked all the red LED lights the project needed.  That's where the tacky-but-cute idea of doing the colors of the American flag came in.  
 
 ### Execution
 
