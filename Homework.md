@@ -19,6 +19,9 @@ You must post assignments to the class homework page on the **following Tuesday,
 
 * Keep working on your Halloween costume! Post construction photos, inspiration, sketches, schematics, code, etc. 
 
+### Your Homework 
+* 
+
 ## Week 4
 ### due 10/9
 
