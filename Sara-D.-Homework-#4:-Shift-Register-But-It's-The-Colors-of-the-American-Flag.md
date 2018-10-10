@@ -108,3 +108,5 @@ int masks[] = {B11111110, B11111101, B11111011, B11110111, B11101111, B11011111,
    if(state == ON){ledState = ledState | bits[led];} //if the bit is on we will add it to ledState
    updateLEDs(ledState);              //send the new LED state to the shift register
  }
+
+> that Gist link doesn't work- instead it's some sort of horrifying .js file (javascript?). these LEDs never fade! It's definitely important to triple-check everything when doing physical computing... one mistake and things may not work.
