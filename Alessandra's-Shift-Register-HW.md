@@ -9,7 +9,7 @@
 This code is basically a remake of the knight rider light assignment but I animated the lights to turn on two lights at a time.
 
 
-```
+```cpp
 /*
 HW 4 by Alessandra Vertrees - Shift Register
 */
