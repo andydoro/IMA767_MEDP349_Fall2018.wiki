@@ -16,6 +16,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Tanveer - [Shift Register HW](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer:-Shift-Register)
 * Edward - [Shift Register](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/shift-register-eddy)
 * Dongni - [Shift Register HW](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Shift-Register-HW-(Dongni))
+* Laura - [Shift Register LED Pattern](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Shift-Register-LED-Pattern)
 
 ## Week 3
 ### due 10/2
