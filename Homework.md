@@ -40,6 +40,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Dongni - [Shift Register HW](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Shift-Register-HW-(Dongni))
 * Laura - [Shift Register LED Pattern](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Shift-Register-LED-Pattern)
 * Sara - ["'Murican" Shift Register](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Sara-D.-Homework-%234:-Shift-Register-But-It's-The-Colors-of-the-American-Flag)
+* Alessandra - [knight rider wiff shift register](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Alessandra's-Serial-Communication-HW)
 
 ## Week 3
 ### due 10/2
