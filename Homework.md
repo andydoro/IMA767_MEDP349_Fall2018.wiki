@@ -1,5 +1,24 @@
 You must post assignments to the class homework page on the **following Tuesday, 11pm** before class. Bring your work to class each week and be prepared to talk about it. For each week an assignment is late, 10 points will be deducted from its grade. If you are submitting homework late, let me know by email.
 
+## Week 5
+### due 10/16
+
+* READ Blum Ch. 8-9 on I<sup>2</sup>C and SPI communication
+  * These tutorials are also helpful: 
+    * [Asynchronous Serial Communication](https://itp.nyu.edu/physcomp/lessons/serial-communication/serial-communication-the-basics/)
+    * [Synchronous Serial Communication](https://itp.nyu.edu/physcomp/lessons/serial-communication/synchronous-serial-communication-the-basics/)
+
+* WATCH these videos:
+  * [Video: Synchronous Serial - Intro](https://vimeo.com/111224388)
+  * [Video: Synchronous Serial - I2C](https://vimeo.com/111239036)
+
+* Make sure you understand how to install Arduino libraries
+  * [Arduino Libraries Tutorial](https://learn.adafruit.com/adafruit-all-about-arduino-libraries-install-use)
+
+* CODE: create something using arrays and `for` loops. If you want, try rewriting some earlier code like your Knightrider assignment. when you rewrite code but the behavior is the same this is called [refactoring](https://en.wikipedia.org/wiki/Code_refactoring) 
+
+* Keep working on your Halloween costume! Post construction photos, inspiration, sketches, schematics, code, etc. 
+
 ## Week 4
 ### due 10/9
 
