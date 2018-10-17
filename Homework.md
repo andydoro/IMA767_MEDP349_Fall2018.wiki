@@ -39,6 +39,8 @@ You must post assignments to the class homework page on the **following Tuesday,
 * [Edward](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/arrays)
 * Atimu - [Musical Keyboard](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Musical-Keyboard) 
 
+* Scarlett - https://m.youtube.com/my_videos
+
 ## Week 4
 ### due 10/9
 
