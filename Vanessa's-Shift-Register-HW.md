@@ -7,6 +7,6 @@ For starters, my LED #s 1 and 5 are duller than the others. I think that's an is
 Conclusion:
 Overall, I'm happy with the final product It's cool to be able to do a pattern and see the results after all that wiring! It would be cool to maybe include audio in the future that matches the light patterns
 
-Video:
+[https://vimeo.com/295501886](Video)
 
 Code:
