@@ -1,5 +1,13 @@
 You must post assignments to the class homework page on the **following Tuesday, 11pm** before class. Bring your work to class each week and be prepared to talk about it. For each week an assignment is late, 10 points will be deducted from its grade. If you are submitting homework late, let me know by email.
 
+## Week 6
+### due 10/23
+
+* READ Blum Ch. 4 
+* CODE continue working on the in-class assignment
+* Keep working on your Halloween costume. Present your idea in a wiki post. You must include construction photos, inspiration, sketches, schematics, code, etc.
+
+
 ## Week 5
 ### due 10/16
 
@@ -26,6 +34,8 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Alessandra - [Random light show](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Homework-5)
 * Amy - [Twinkle Twinkle - now more efficient with array & loop](https://github.com/AMJ00/twinkle/wiki/Twinkle-code-with-array)
 * Tanveer - [Halloween Update](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer:-Halloween-and-For-Loops)
+
+
 ## Week 4
 ### due 10/9
 
