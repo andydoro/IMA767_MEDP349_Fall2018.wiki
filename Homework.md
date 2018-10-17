@@ -20,7 +20,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Keep working on your Halloween costume! Post construction photos, inspiration, sketches, schematics, code, etc. 
 
 ### Your Homework 
-* 
+* Laura - [Improved KnightRider LEDs](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Improved-Knight-Rider-Homework)
 
 ## Week 4
 ### due 10/9
