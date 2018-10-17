@@ -21,7 +21,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 
 ### Your Homework 
 * Laura - [Improved KnightRider LEDs](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Improved-Knight-Rider-Homework)
-
+* Dongni -[Using arrays and for loops](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Arrays-and-for-loops)
 ## Week 4
 ### due 10/9
 
