@@ -9,4 +9,4 @@ Overall, I'm happy with the final product It's cool to be able to do a pattern a
 
 [https://vimeo.com/295501886](Video)
 
-Code:
+[https://github.com/vanessasun64/PHYSICAL-COMPUTING-HW/blob/master/shiftregister.ino](code)
