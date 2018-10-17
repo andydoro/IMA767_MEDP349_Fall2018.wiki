@@ -4,7 +4,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 ### due 10/23
 
 * READ Blum Ch. 4 
-* CODE continue working on the in-class assignment. Make an interactive system using the sensor, or use another sensor in your Arduino kit. Feel free to use any items in your Arduino kit. You can refer to the [Elegoo documentation](https://www.elegoo.com/tutorial/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2018.09.20.zip) if you need more information.
+* CODE continue working on the in-class assignment. Make an interactive system using the sensor, or use another sensor in your Arduino kit. Feel free to use any items in your Arduino kit, particularly some of the ones you aren't familiar with yet and want to explore. You can refer to the [Elegoo documentation](https://www.elegoo.com/tutorial/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2018.09.20.zip) if you need more information.
 * Keep working on your Halloween costume. Present your idea in a wiki post. You must include construction photos, inspiration, sketches, schematics, code, etc.
 
 ### Your Homework 
