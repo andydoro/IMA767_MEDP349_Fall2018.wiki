@@ -1,0 +1,10 @@
+For the Halloween costume project, I'm doing Harry Potter Themed Props to go with a Harry Potter costume.
+
+The goal is to make a wand and a snitch: (Photos are from Instructables)
+
+A wand would look like this:
+https://cdn.instructables.com/FE2/XXPI/G3KY0OCS/FE2XXPIG3KY0OCS.LARGE.jpg
+
+
+The snitch would use a battery to make it motorized like this example photo:
+https://cdn.instructables.com/FVZ/39LE/I00TJUIZ/FVZ39LEI00TJUIZ.LARGE.jpg
