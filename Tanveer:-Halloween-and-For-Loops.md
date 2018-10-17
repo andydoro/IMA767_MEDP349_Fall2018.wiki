@@ -25,3 +25,12 @@ Battery Pack with Switch, 3V Coin Battery, LED, Wooden Stick, Wire, Brown Electr
 
 Snitch:
 Ping Pong Ball, Clear Tape, Gold Paint, Coin Cell Battery, Coin Cell Battery Holder, 
+
+
+
+***
+
+
+***
+A previous Homework of mine, KnightRider, as seen here, https://www.youtube.com/watch?v=lyMDJ6-zFdQ&feature=youtu.be
+was also updated to use more for loops rather than the if/else statements, and provides the same result with cleaner code. 
