@@ -25,6 +25,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Gigi - [Knight Rider: arrays & for loops](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/arrays-&-for-loops)
 * Alessandra - [Random light show](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Homework-5)
 * Amy - [Twinkle Twinkle - now more efficient with array & loop](https://github.com/AMJ00/twinkle/wiki/Twinkle-code-with-array)
+* Tanveer - [Halloween Update](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer:-Halloween-and-For-Loops)
 ## Week 4
 ### due 10/9
 
