@@ -43,6 +43,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Alessandra - [knight rider wiff shift register](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Alessandra's-Shift-Register-HW)
 * Atimu - [Shift Register LEDs HW](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Shift-Registers-HW)
 * Mark Carles - [Shift Register](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Shift-Register-Mark-Carles)
+* Vanessa - [SHIFT REGISTER] (https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa's-Shift-Register-HW)
 
 
 ## Week 3
