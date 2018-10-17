@@ -2,6 +2,8 @@ For the Halloween costume project, I'm doing Harry Potter Themed Props to go wit
 
 The goal is to make a wand and a snitch: (Photos are from Instructables)
 
+***
+
 A wand would look like this:
 
 
@@ -12,3 +14,14 @@ The snitch would use a battery to make it motorized like this example photo:
 
 
 https://cdn.instructables.com/FVZ/39LE/I00TJUIZ/FVZ39LEI00TJUIZ.LARGE.jpg
+
+
+***
+
+Materials I Need:
+
+Wand:
+Battery Pack with Switch, 3V Coin Battery, LED, Wooden Stick, Wire, Brown Electrical Tape, Wire Strippers,
+
+Snitch:
+Ping Pong Ball, Clear Tape, Gold Paint, Coin Cell Battery, Coin Cell Battery Holder, 
