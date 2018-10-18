@@ -29,7 +29,8 @@ You must post assignments to the class homework page on the **following Tuesday,
 
 * Keep working on your Halloween costume! Post construction photos, inspiration, sketches, schematics, code, etc. 
 
-### Your Homework 
+### Your Homework
+ 
 * Laura - [Improved KnightRider LEDs](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Improved-Knight-Rider-Homework)
 * Dongni -[Using arrays and for loops](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Arrays-and-for-loops)
 * Gigi - [Knight Rider: arrays & for loops](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/arrays-&-for-loops)
