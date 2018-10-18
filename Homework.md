@@ -37,9 +37,8 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Alessandra - [Random light show](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Homework-5)
 * Amy - [Twinkle Twinkle - now more efficient with array & loop](https://github.com/AMJ00/twinkle/wiki/Twinkle-code-with-array)
 * Tanveer - [Halloween Update](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer:-Halloween-and-For-Loops)
-* [Edward](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/arrays)
-* Atimu - [Musical Keyboard](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Musical-Keyboard) 
-
+* Edward - [arrays](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/arrays)
+* Atimu - [Musical Keyboard](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Musical-Keyboard)
 * Scarlett - https://m.youtube.com/my_videos
 
 ## Week 4
