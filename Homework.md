@@ -1,5 +1,18 @@
 You must post assignments to the class homework page on the **following Tuesday, 11pm** before class. Bring your work to class each week and be prepared to talk about it. For each week an assignment is late, 10 points will be deducted from its grade. If you are submitting homework late, let me know by email.
 
+## Week 7
+### due 10/30
+
+* Complete your Halloween costume. Present your costume in a wiki post. Your costume will be judged on: 
+  * creativity / originality
+  * technical complexity
+  * quality of documentation
+
+* You must include photos or video, construction photos, inspiration, sketches, schematics, well-commented code, etc. See the [Documention Guidelines](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Documentation-Guidelines]
+
+### Your Homework 
+* 
+
 ## Week 6
 ### due 10/23
 
