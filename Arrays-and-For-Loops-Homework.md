@@ -7,5 +7,5 @@
 ## What to improve
 ### It would be fun to add more lights and create a bigger array.
 
-[video](https://www.youtube.com/watch?v=azRjh2dUa0s)
-[code](https://github.com/vanessasun64/PHYSICAL-COMPUTING-HW/blob/master/arraysandforloops.ino)
+# [video](https://www.youtube.com/watch?v=azRjh2dUa0s)
+# [code](https://github.com/vanessasun64/PHYSICAL-COMPUTING-HW/blob/master/arraysandforloops.ino)
