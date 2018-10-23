@@ -22,6 +22,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 
 ### Your Homework 
 * Laura - [Temp and Humidity Displayed with LCD](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Temperature-and-Humidity-Displayed-with-Liquid-Crystal)
+* Jialing - [Ultrasonic Sensor] 
 
 ## Week 5
 ### due 10/16
