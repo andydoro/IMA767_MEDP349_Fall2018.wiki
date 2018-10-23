@@ -21,7 +21,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Keep working on your Halloween costume. Present your idea in a wiki post. You must include construction photos, inspiration, sketches, schematics, code, etc.
 
 ### Your Homework 
-* 
+* Laura - [Temp and Humidity Displayed with LCD](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Temperature-and-Humidity-Displayed-with-Liquid-Crystal)
 
 ## Week 5
 ### due 10/16
