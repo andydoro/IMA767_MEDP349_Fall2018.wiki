@@ -11,7 +11,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 * You must include photos or video, construction photos, inspiration, sketches, schematics, well-commented code, etc. See the [Documention Guidelines](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Documentation-Guidelines]
 
 ### Your Homework 
-* Alessandra Vertrees - [Temperature controlled lights](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/BME280-with-LEDs)
+*
 
 ## Week 6
 ### due 10/23
@@ -25,6 +25,8 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Jialing - [Ultrasonic Sensor](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Ultrasonic-sensor)
 * Sara - [The Buzzing Sensor That Doesn't Buzz](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Buzz-Motion-Sensor-&-Halloween-Costume-Update)
 * Vanessa - [Halloween Costume Update- sketches](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa's-Halloween-Costume)
+* Alessandra Vertrees - [Temperature controlled lights](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/BME280-with-LEDs)
+* Edward - [LCD temperature display](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/lcd-temperature-display)
 
 ## Week 5
 ### due 10/16
