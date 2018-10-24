@@ -45,3 +45,5 @@ digitalWrite(buzzPin, LOW);
 // Waiting 60 ms won't hurt any one
 delay(60);
 }
+
+As for Halloween costume updates, I have sketches lying around, but I need to find them first before I can link them... whoops!
