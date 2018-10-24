@@ -29,6 +29,9 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Alessandra Vertrees - [Temperature controlled lights](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/BME280-with-LEDs)
 * Edward - [LCD temperature display](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/lcd-temperature-display)
 * Amy - [automatic light for shower](https://github.com/AMJ00/shower-light/wiki/automatic-shower-light)
+* Mark Carles - [Halloween Clank Buddy](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Robot-Buddy)
+
+
 
 ## Week 5
 ### due 10/16
