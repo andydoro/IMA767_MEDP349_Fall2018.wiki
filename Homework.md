@@ -8,7 +8,7 @@ You must post assignments to the class homework page on the **following Tuesday,
   * technical complexity
   * quality of documentation
 
-* You must include photos or video, construction photos, inspiration, sketches, schematics, well-commented code, etc. See the [Documention Guidelines](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Documentation-Guidelines]
+* You must include photos or video, construction photos, inspiration, sketches, schematics, well-commented code, etc. See the [Documention Guidelines](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Documentation-Guidelines)
 
 ### Your Homework 
 *
