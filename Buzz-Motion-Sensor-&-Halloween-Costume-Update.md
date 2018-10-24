@@ -4,7 +4,7 @@ Inspired by the motion sensor included in my Arduino kit, I looked up a few proj
 
 Speaking of coding, here's the code I used from Ali's tutorial (I'm not uploading it as a part of my own repository or gist because it isn't mine, my code is derivative at best):
 
-```
+```cpp
 /*
 This code should work to get warning cross the buzzer when something be closer than 0.5 meter
 Circuit is ultrasonic sensor and buzzer +5v and Arduino uno is used
@@ -49,3 +49,5 @@ delay(60);
 ```
 
 As for Halloween costume updates, I have sketches lying around, but I need to find them first before I can link them... whoops!
+
+> OK, this is great. About the buzzer, try writing some code to just have it buzz and see if you can get that working separately. I'm wondering if this might be the passive / active buzzer issue. You could also try the `tone` function instead `digitalWrite`.
