@@ -50,4 +50,4 @@ delay(60);
 
 As for Halloween costume updates, I have sketches lying around, but I need to find them first before I can link them... whoops!
 
-> OK, this is great. About the buzzer, try writing some code to just have it buzz and see if you can get that working separately. I'm wondering if this might be the passive / active buzzer issue. You could also try the `tone` function instead `digitalWrite`.
+> OK, this is great. About the buzzer, try writing some code to just have it buzz and see if you can get that working separately. I'm wondering if this might be the passive / active buzzer issue. You could also try the `tone` function instead of `digitalWrite`.
