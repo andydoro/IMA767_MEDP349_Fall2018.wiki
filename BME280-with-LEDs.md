@@ -113,4 +113,6 @@ void printValues() {
 
 # Halloween
 --photos will come tomorrow
+![EL Wire bodysuit](https://lh3.googleusercontent.com/0_6FSnkKBHhF1e-r5Qdqd94C0s8PhSuAqxOY-igyH2M4jw1pwKYjluQNUR0jqqTt2YW4U8iDtZacdDvVbz-3GZGcP3HnKwNlfy_eV70xISsK7_cUOu0fyx7vQCAGh-Rh8I9UyWUmfn0msQwtbhEJVD3qrLCxyYCAm6VkYniEgAOiU43v9iU8Ds--P3ktBdt6xYnJMfV78znITErUfmlbCIaHBll_kB8lIYtvesjYxMZl0RrBLJLT5Rr0Yt3pMFK7PAUEyOZojJfO9zCe5ivEcxF139I_JOHBj_XVcWypQ_Xf0SqhUj761JQIeyt2r06_dbxtRfGm9FIT-bDBpHargjidBlbx79PZrjsZCYKoawaS8Ollj0eQ58nv_UynqLglO7FPODscEoL47cziRiQ59deMGhaP-T7Y_fiATppKjh6Ew50KUrKlxiX-10sGMO4UGX6y5Anli62UjW6e49MJ3qlIAFQACUwr83vkUASr7MCwdvE0-rT6EvcB_YbTmUZlrm52o9ve4ZtspkGORlFZzDjgDi8ZxAAqPdnKAcoH1v0ZWyOjLQR_k-9fnXofff39wWyM0Emu76WizysEghWmtgyI6_v-0lpUEp1yhZxKiQzwIj82NbfF3wwVuV4zDBgqG-DTADxuUUyXqfGAGxDRlKDCVw=w1026-h1326-no)
 
+This is kind of what i'm thinking about for my costume. Using blue and purple EL Wire I should be able to come up with something similar to this. I'm thinking I can arrange the wires so that the batteries are all on one side and can be put into a fanny pack.
