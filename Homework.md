@@ -22,6 +22,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 
 ### Your Homework 
 * Laura - [Temp and Humidity Displayed with LCD](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Temperature-and-Humidity-Displayed-with-Liquid-Crystal)
+* Tanveer - [Temperature Sensor](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer:-Temperature-Sensor)
 * Jialing - [Ultrasonic Sensor](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Ultrasonic-sensor)
 * Sara - [The Buzzing Sensor That Doesn't Buzz](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Buzz-Motion-Sensor-&-Halloween-Costume-Update)
 * Vanessa - [Halloween Costume Update- sketches](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa's-Halloween-Costume)
