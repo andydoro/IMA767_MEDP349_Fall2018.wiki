@@ -77,6 +77,10 @@ DIY remote control boat race
 
 ## October
 
+### October 10-31, Tuesday-Sunday, 7-10pm
+[Tony Oursler: Tear of the Cloud](https://www.publicartfund.org/view/exhibitions/6645_tony_oursler_tear_of_the_cloud)  
+Riverside Park South / Hudson River 
+
 ### October 21 - February 19, 2019
 [Bruce Nauman, Disappearing Acts](https://www.moma.org/calendar/exhibitions/3852)  
 MOMA & PS1, Midtown & LIC
