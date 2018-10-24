@@ -3,7 +3,7 @@ I basically used the BME sensor and used the temperature data to control the num
 
 I wanted to use the shift register, but that was a little complicated. I think the BME sensor would be cool to integrate with some of my neopixel strips, too. I will try these out tomorrow.
 
-```
+```cpp
 ///BME Includes
 #include <Adafruit_BME280.h>
 #include <Wire.h>
