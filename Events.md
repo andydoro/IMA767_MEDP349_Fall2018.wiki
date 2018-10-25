@@ -85,6 +85,11 @@ Riverside Park South / Hudson River
 [Bruce Nauman, Disappearing Acts](https://www.moma.org/calendar/exhibitions/3852)  
 MOMA & PS1, Midtown & LIC
 
+### October 31
+[Halloween Parade](http://halloween-nyc.com/)  
+West Village  
+This year's theme: "I AM a Robot"
+
 ## November 
 
 ### November 6
