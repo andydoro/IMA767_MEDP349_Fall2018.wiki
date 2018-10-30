@@ -21,7 +21,7 @@ You must post assignments to the class homework page on the **following Tuesday,
   * eat beforehand
 
 ### Your Homework 
-*
+* Tanveer - [Halloween "Costume"](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer:-Halloween-Costume)
 
 ## Week 6
 ### due 10/23
