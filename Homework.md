@@ -9,7 +9,16 @@ You must post assignments to the class homework page on the **following Tuesday,
   * quality of documentation
 
 * You must include photos or video, construction photos, inspiration, sketches, schematics, well-commented code, etc. See the [Documention Guidelines](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Documentation-Guidelines)
-* Be prepared to give a 5-10 minute presentation on your costume in class!
+* Be prepared to give a 5-10 minute presentation on your costume in class! Some topics to discuss:
+  * concept and inspiration
+  * electronic and non-electronic aspects of the design and construction
+  * circuitry and code (if applicable)
+* Tips for good costuming if you'll be in the parade:
+  * make sure you can see well enough 
+  * wear comfortable shoes
+  * make sure to dress warm enough, possibly with an underlayer or gloves
+  * bring spare batteries! A fannypack or some other bag can be useful for this
+  * eat beforehand
 
 ### Your Homework 
 *
