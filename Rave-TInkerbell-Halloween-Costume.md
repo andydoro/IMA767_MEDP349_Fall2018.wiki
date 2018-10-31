@@ -11,6 +11,7 @@ Then I made an extremely bootleg clip to attach the sound-driver to my tights:<b
 <img src="https://i.imgur.com/yta6kvk.jpg" width="500"><br>
 Feed the wire from my tights to the wings via a hole cut into the dress:<br>
 <img src="https://i.imgur.com/WuuxyQT.jpg" width="500"><br> 
-End Result: (I couldn't get a good video of the wings blinking with the music) <br>
+End Result: (I couldn't get a good video of the wings blinking with the music)<a href="https://i.imgur.com/nAPbhaR.mp4"> Gif of the Blinking! </a> <br>
 <img src="https://i.imgur.com/qiIdA6H.jpg"width=500>
 <img src="https://i.imgur.com/2VNxFSS.jpg" width="600">
+
