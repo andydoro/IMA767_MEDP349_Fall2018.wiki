@@ -45,8 +45,7 @@ You don't necessarily have to create a working work of art for this assignment (
 * Eddy - [Merging Forced Egalitarian Society Burning Man with Libertarian Steampunk Culture](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Merging-Forced-Egalitarian-Society-Burning-Man-with-Libertarian-Steampunk-Culture)
 * Gigi - [Gigi's Halloween Costume](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Gigi's-Halloween-Costume)
 * Jialing - [Jialing's Halloween Costume](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Jialing---Halloween-costume)
-
-*Dongni - [Dongni's Halloween Costume(decoration)](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Dongni_Halloween-Costume(decoration))
+* Dongni - [Dongni's Halloween Costume(decoration)](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Dongni_Halloween-Costume(decoration))
 
 ## Week 6
 ### due 10/23
