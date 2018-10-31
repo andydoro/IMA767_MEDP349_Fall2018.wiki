@@ -1,4 +1,4 @@
-![](http://ahnjihye.com/wp-content/uploads/2018/10/UNADJUSTEDNONRAW_thumb_12.jpg)
+![](http://ahnjihye.com/wp-content/uploads/2018/10/UNADJUSTEDNONRAW_thumb_12-e1540983656731.jpg)
 
 Progress Pictures: http://ahnjihye.com/halloween-costume/
 
