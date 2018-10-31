@@ -3,3 +3,6 @@
 Progress Pictures: http://ahnjihye.com/halloween-costume/
 
 Video: https://youtu.be/bN21OuOYc0k
+
+Video:
+https://youtu.be/k2HOttBr0WE
