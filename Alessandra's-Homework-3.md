@@ -11,7 +11,7 @@ This assignment was a little difficult for me. I wanted to use multiple potentio
 
 ## Halloween Costume
 
-![?](https://www.artificeclothing.com/em/shop/ProdImages/stync5.jpg))
+![?](https://www.artificeclothing.com/em/shop/ProdImages/stync5.jpg)
 
 Something like this?!!!!
 
