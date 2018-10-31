@@ -34,7 +34,6 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Gigi - [Gigi's Halloween Costume](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Gigi's-Halloween-Costume)
 
 
-https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Gigi---Halloween-Costume
 ## Week 6
 ### due 10/23
 
