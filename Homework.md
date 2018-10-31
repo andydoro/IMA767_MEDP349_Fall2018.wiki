@@ -23,6 +23,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 ### Your Homework 
 * Tanveer - [Halloween "Costume"](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer:-Halloween-Costume)
 * Vanessa - [Vanessa's Halloween Costume](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa's-Halloween-Costume-Final?fbclid=IwAR32u4_70DztZEih6wqD0MF43IcHEF49-_b2FQcGWKA4j06GgmlVz06mmC0)
+* Alessandra - [Alessandra's Halloween Costume](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Halloween-Costume)
 
 ## Week 6
 ### due 10/23
