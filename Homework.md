@@ -7,6 +7,10 @@ Next week will be the day following the election. We don't know what the results
 
 See my examples of [political art](https://github.com/andydoro/IMA767_MEDP349_Fall2018/blob/master/week08/politics.md). 
 
+READ: 
+* [Mark Dery - Culture Jamming](http://markdery.com/?page_id=154)
+* [Critical Art Ensemble - Contestational Robots](http://www.tacticalmediafiles.net/articles/3224/Contestational-Robotics)
+
 You don't necessarily have to create a working work of art for this assignment (since there is only a week) although if you're able to create a prototype, all the better. Create a proposal for this artwork which responds to the election in some way.
 
 ## Week 7
