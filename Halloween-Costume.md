@@ -1,8 +1,12 @@
 ## inspo
+These pictures inspired me to make some space-related EL wire bodysuit for halloween. 
 ![inspo1](https://www.artificeclothing.com/em/shop/ProdImages/stync5.jpg)
 ![inspo2](https://myriadwhimsies.files.wordpress.com/2011/05/lightmuses-visualdrugstore.jpg)
 
 ## sketches
+After making a series of sketches in a notebook, this was a really ambitious idea of what I wanted my costume to look like.
 ![EL Wire bodysuit](https://lh3.googleusercontent.com/0_6FSnkKBHhF1e-r5Qdqd94C0s8PhSuAqxOY-igyH2M4jw1pwKYjluQNUR0jqqTt2YW4U8iDtZacdDvVbz-3GZGcP3HnKwNlfy_eV70xISsK7_cUOu0fyx7vQCAGh-Rh8I9UyWUmfn0msQwtbhEJVD3qrLCxyYCAm6VkYniEgAOiU43v9iU8Ds--P3ktBdt6xYnJMfV78znITErUfmlbCIaHBll_kB8lIYtvesjYxMZl0RrBLJLT5Rr0Yt3pMFK7PAUEyOZojJfO9zCe5ivEcxF139I_JOHBj_XVcWypQ_Xf0SqhUj761JQIeyt2r06_dbxtRfGm9FIT-bDBpHargjidBlbx79PZrjsZCYKoawaS8Ollj0eQ58nv_UynqLglO7FPODscEoL47cziRiQ59deMGhaP-T7Y_fiATppKjh6Ew50KUrKlxiX-10sGMO4UGX6y5Anli62UjW6e49MJ3qlIAFQACUwr83vkUASr7MCwdvE0-rT6EvcB_YbTmUZlrm52o9ve4ZtspkGORlFZzDjgDi8ZxAAqPdnKAcoH1v0ZWyOjLQR_k-9fnXofff39wWyM0Emu76WizysEghWmtgyI6_v-0lpUEp1yhZxKiQzwIj82NbfF3wwVuV4zDBgqG-DTADxuUUyXqfGAGxDRlKDCVw=w1026-h1326-no)
+
 ## real thing
+After weeks of trial and error, I figured out a do-able way to sew the EL Wire on to the bodysuit and also make a belt! The circuit is basically just two 9 feet rolls of purple EL wire, two battery packs, and four AA batteries. The battery packs are clipped into the belt in the back.
 ![pic](https://lh3.googleusercontent.com/G8OUY0zh-zbBrV3faotkVHqd4gTON4VCFAxhRge2obOoOTPiT20DCuueMRKj-vpMg0P5R1ajVc-e2wikkVQ1jBF6wMFJt6lp3AkoQzlbKUn6oIfSoc2O0FuQapz9Qypbp57QN9pg5vlgv1_3rXAa1N2EaJ9LEik5y2lgQ0TEvAmFtRvpvo6_3U__Xb1BiZINkyrW6JTzBZx03FHRI0yjjF8xIvtz5t8mNRmfLCeIOuOfyKka5dpMPW4Es8pjk2piVUBp1VE3VoJOwU_yYkpXS_KhaIuEdVkGBIqv-L7apxJYjvcxRXVDVU3R8zpyTIAULogcot8F4rppOtOjzJFjJpFUWCKhwbHF-Dd9fCebF4H2US6sCyYZa0Ux4fzZZWX1WlVp2YXpf53E6m3QQYFvLbGRIXhxZCuwxHN7l2sXJRjlKUN5vIimqikd5H2DhPKTK9D27At9YFe4UoVfI8cJPWSqZ1aSlw7yGQ_36t4QeAzMOJvWcl4aj-QbO__c75xOP5oi8nl3kjNLulEIfaeWPcDgIFsLDY0ohF4XDrN1y3Fv68wAcs4ic4RVrKHroA4_ojLdQ7Fx5G-AvIer_TfkUvEmijJSnb0GwuBb485zVx-Xd773buRsebCMIkrDlsUThkW_5cOtBdBoEA3j8sZKj_NXDA=w996-h1326-no)
