@@ -31,7 +31,10 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Alessandra - [Alessandra's Halloween Costume](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Halloween-Costume)
 * Laura - [Laura's Halloween Costume](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Rave-TInkerbell-Halloween-Costume)
 * Eddy - [Merging Forced Egalitarian Society Burning Man with Libertarian Steampunk Culture](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Merging-Forced-Egalitarian-Society-Burning-Man-with-Libertarian-Steampunk-Culture)
+* Gigi - [Gigi's Halloween Costume](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Gigi's-Halloween-Costume)
 
+
+https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Gigi---Halloween-Costume
 ## Week 6
 ### due 10/23
 
