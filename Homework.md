@@ -5,7 +5,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 
 Next week will be the day following the election. We don't know what the results will be. Many people partly blame "technology" for our current "polarized" political climate. How can we make art which responds to the election? This response can be interpreted in the broadest possible way- with anger, with optimism about a possible better future, or even ambivalence about our ability to change things.
 
-See my examples of [political art](https://github.com/andydoro/IMA767_MEDP349_Fall2018/blob/master/week08/politics.md) 
+See my examples of [political art](https://github.com/andydoro/IMA767_MEDP349_Fall2018/blob/master/week08/politics.md). 
 
 You don't necessarily have to create a working work of art for this assignment (since there is only a week) although if you're able to create a prototype, all the better. Create a proposal for this artwork which responds to the election in some way.
 
