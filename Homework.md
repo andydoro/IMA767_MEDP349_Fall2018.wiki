@@ -14,6 +14,8 @@ READ:
 
 You don't necessarily have to create a working work of art for this assignment (since there is only a week) although if you're able to create a prototype, all the better. Create a proposal for this artwork which responds to the election in some way.
 
+Also, you can consider submitting your political artwork to [The Art of Protest](https://ooa.artsathunter.net/event/submissions-due-for-the-art-of-protest/), due November 15.
+
 ### Your Homework
 * 
 
