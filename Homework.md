@@ -1,7 +1,7 @@
 You must post assignments to the class homework page on the **following Tuesday, 11pm** before class. Bring your work to class each week and be prepared to talk about it. For each week an assignment is late, 10 points will be deducted from its grade. If you are submitting homework late, let me know by email so that I can give you credit.
 
 ## Week 8
-### due 11/4
+### due 11/6
 
 Next week will be the day following the election. We don't know what the results will be. Many people partly blame "technology" for our current "polarized" political climate. But Twitter and Facebook were also credited (perhaps wrongly) for contributing to the Arab Spring. How can we make art which responds to the election? This response can be interpreted in the broadest possible way- with anger, with optimism about a possible better future, or even ambivalence about our ability to change things.
 
