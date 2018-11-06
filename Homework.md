@@ -15,7 +15,7 @@ DO:
 
     * top down: Start with a concept. Think about different topics you're interested in. Think about the effect you want to create, then figure out the technical details of how to achieve this. Your project can be something useful or something useless.
 
-    * Find related project ideas. Are there other projects that interrogate a similar space, or just projects you like? It's often not a bad idea to start off by trying to recreate something- it's a good learning exercise and your project will be different depending on how you decide to execute it. A big advantage of "open source" is that people are invited to improve upon what others have done. Can you do it better?
+    * Find related project ideas. Are there other projects that interrogate a similar space, or just projects you like? It's often not a bad idea to start off by trying to recreate something- it's a good learning exercise and your project will be different depending on how you decide to execute it. A big advantage of "open source" is that people are invited to improve upon what others have done. Can you do it better? As Tom Igoe writes, the same ideas and themes recur but are executed differently.
 
 * FIND: 3 projects you like and add links to them. Find interesting ideas from art and design. Look through the links in [Resources](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Resources) for project tutorials, codes, etc.
 
