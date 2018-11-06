@@ -13,7 +13,16 @@ DO:
 
     * bottom up: Find an interesting effect and build a project around that effect. Think about different available sensors and actuators and the possibilities of connecting them in interesting ways. Inputs and outputs are basics of interaction, so think about how you can combine a sensor and an actuator in some interesting combination. Most of the Adafruit products have associated [learn guides](http://learn.adafruit.com/) and examples which show what you can do with some peripheral.
 
-    * top down: Start with a concept. Think about different topics you're interested in. Think about the effect you want to create, then figure out the technical details of how to achieve this. Your project can be something useful or something useless.
+    * top down: Start with a concept. Think about different topics you're interested in. Think about concepts or things you already work with; is there a way to approach them in a new way with the skills you've learned in this class? Think about the effect you want to create, then figure out the technical details of how to achieve this. Your project can be something useful or something useless.     
+      1. Start with the raw idea
+         * What would you make if you could make any physical computing project? If you weren't limited by time/knowledge/resources/etc.?
+
+      2. Pare it down
+         * What's the simplest version of this that you could achieve given your time/technical/material constraints?
+
+      3. Build and adjust
+         * Build with the pared down version as your initial goal. As you make progress, you'll have a better idea of what's working and what isn't, what you'll have to change or take out, what you can add back in from your original idea, etc. Or your project may go in a completely different direction as you go along, which is totally fine! In other words, iterate, refine, and improve.
+     
 
     * Find related project ideas. Are there other projects that interrogate a similar space, or just projects you like? It's often not a bad idea to start off by trying to recreate something- it's a good learning exercise and your project will be different depending on how you decide to execute it. A big advantage of "open source" is that people are invited to improve upon what others have done. Can you do it better? As Tom Igoe writes, the same ideas and themes recur but are executed differently.
 
