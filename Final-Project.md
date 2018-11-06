@@ -20,7 +20,7 @@ Please shop around and see what's available out there. There's a huge variety of
 
 You are welcome to be creative with materials but these projects should be more polished than your previous homework assignments (e.g. no cardboard and tape prototypes). If you're making a physical controller, make a physical controller. Don't just stick a bunch of buttons on a breadboard and leave your circuits exposed. This is acceptable for homework assignments but your final product should take it one step further.
 
-## What Can't You Do?
+## What You Should Avoid
 
 Don't try to do a project that would be much better executed on a full computer or as a smartphone app. The point of physical computing is to explore alternative possibilities for computers when they become inexpensive, highly portable, and with inputs and outputs which are different from a standard desktop computer.
 
