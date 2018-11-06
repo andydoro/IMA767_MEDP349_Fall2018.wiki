@@ -7,7 +7,7 @@ READ: [Physical Computing's Greatest Hits (and Misses)](https://www.tigoe.com/bl
 
 DO: 
 
-* Start to consider what you'd like to do for your final project. 
+* Start to consider what you'd like to do for your final project. [Here are the requirements](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Final-Project)
   
   * Some ways to think of project ideas:
 
