@@ -1,6 +1,6 @@
 Here's a link to the [code's own gist!](https://gist.github.com/sdaless/d35e0b2e7fed84fbf0ec700a64a27f50)  The behavior is the same as the previous iteration of the stoplight code.
 
-```
+```cpp
 /* STOPLIGHT - Blink - EDIT
 Repeatedly turns three LEDs on for one second, then off for one second in succession. */
 
