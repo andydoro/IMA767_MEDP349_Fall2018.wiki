@@ -1,5 +1,28 @@
 You must post assignments to the class homework page on the **following Tuesday, 11pm** before class. Bring your work to class each week and be prepared to talk about it. For each week an assignment is late, 10 points will be deducted from its grade. If you are submitting homework late, let me know by email so that I can give you credit.
 
+## Week 9
+### due 11/13
+
+READ: [Physical Computing's Greatest Hits (and Misses)](https://www.tigoe.com/blog/category/physicalcomputing/176/)
+
+DO: 
+
+* Start to consider what you'd like to do for your final project. 
+  
+  * Some ways to think of ideas project idea:
+
+    * bottom up: Find an interesting effect and build a project around that effect. Think about different available sensors and actuators and the possibilities of connecting them in interesting ways. Inputs and outputs are basics of interaction, so think about how you can combine a sensor and an actuator in some interesting combination. Most of the Adafruit products have associated [learn guides](http://learn.adafruit.com/) and examples which show what you can do with some peripheral.
+
+    * top down: Start with a concept. Think about different topics you're interested in. Think about the effect you want to create, then figure out the technical details of how to achieve this. Your project can be something useful or something useless.
+
+    * Find related project ideas. Are there other projects that interrogate a similar space, or just projects you like? It's often not a bad idea to start off by trying to recreate something- it's a good learning exercise and your project will be different depending on how you decide to execute it. A big advantage of "open source" is that people are invited to improve upon what others have done. Can you do it better?
+
+* FIND: 3 projects you like, add links to them.
+
+* Do any assignments you've missed. Do tutorials that you find interesting. Look at code examples from previous classes and try to make something new with them. etc etc. Just make sure you don't stop coding and building circuits and that you spend time practicing the topics that you're still struggling with.
+
+
+
 ## Week 8
 ### due 11/6
 
