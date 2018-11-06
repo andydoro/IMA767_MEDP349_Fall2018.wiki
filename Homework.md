@@ -7,7 +7,7 @@ READ: [Physical Computing's Greatest Hits (and Misses)](https://www.tigoe.com/bl
 
 DO: 
 
-* Start to consider what you'd like to do for your final project. [Here are the requirements](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Final-Project)
+* Start to consider what you'd like to do for your [final project]((https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Final-Project). Here are [the requirements](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Final-Project).
   
   * Some ways to think of project ideas:
 
@@ -23,11 +23,13 @@ DO:
      
     * Bottom Up: Find an interesting effect or phenomenon and build a project around that effect. Think about different available sensors and actuators and the possibilities of connecting them in interesting ways. Inputs and outputs are basics of interaction, so think about how you can combine a sensor and an actuator in some interesting combination. Most of the Adafruit products have associated [learn guides](http://learn.adafruit.com/) and examples which show what you can do with that peripheral.
 
-* Find related project ideas. Are there other projects that interrogate a similar space, or just projects you like? It's often not a bad idea to start off by trying to recreate something- it's a good learning exercise and your project will be different depending on how you decide to execute it. A big advantage of "open source" is that people are invited to improve upon what others have done. Can you do it better? As Tom Igoe writes, the same ideas and themes recur but are executed differently.
+FIND: related project ideas. Are there other projects that interrogate a similar space, or just projects you like? It's often not a bad idea to start off by trying to recreate something- it's a good learning exercise and your project will be different depending on how you decide to execute it. A big advantage of "open source" is that people are invited to improve upon what others have done. Can you do it better? As Tom Igoe writes, the same ideas and themes recur but are executed differently.
 
-* FIND: 3 projects you like and add links to them. Find interesting ideas from art and design. Look through the links in [Resources](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Resources) for project tutorials, codes, etc.
+**Find 3 projects you like and add links to them.** Find interesting ideas from art and design. Look through the links in [Resources](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Resources) for project tutorials, ideas, schematics, code, etc.
 
-* DO: any assignments you've missed. Do tutorials that you find interesting. Look at code examples from previous classes and try to make something new with them. etc etc. Just make sure you don't stop coding and building circuits and that you spend time practicing the topics that you're still struggling with.
+**Come to class with an idea or three of what you'd like to do for your final project.** 
+
+DO: any assignments you've missed. Do tutorials that you find interesting. Look at code examples from previous classes and try to make something new with them. etc etc. Just make sure you don't stop coding and building circuits and that you spend time practicing the topics that you're still struggling with.
 
 ### Your Homework
 
