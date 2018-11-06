@@ -17,9 +17,13 @@ DO:
 
     * Find related project ideas. Are there other projects that interrogate a similar space, or just projects you like? It's often not a bad idea to start off by trying to recreate something- it's a good learning exercise and your project will be different depending on how you decide to execute it. A big advantage of "open source" is that people are invited to improve upon what others have done. Can you do it better?
 
-* FIND: 3 projects you like, add links to them.
+* FIND: 3 projects you like and add links to them. Find interesting ideas from art and design. Look through the links in [Resources](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Resources) for project tutorials, codes, etc.
 
-* Do any assignments you've missed. Do tutorials that you find interesting. Look at code examples from previous classes and try to make something new with them. etc etc. Just make sure you don't stop coding and building circuits and that you spend time practicing the topics that you're still struggling with.
+* DO: any assignments you've missed. Do tutorials that you find interesting. Look at code examples from previous classes and try to make something new with them. etc etc. Just make sure you don't stop coding and building circuits and that you spend time practicing the topics that you're still struggling with.
+
+### Your Homework
+
+*
 
 
 
