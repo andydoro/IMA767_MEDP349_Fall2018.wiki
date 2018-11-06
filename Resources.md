@@ -28,7 +28,6 @@
 * [Octopart](https://octopart.com/)
 * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [Programming Design Systems](https://programmingdesignsystems.com/)
-* [BrainPop Swine Flu video](https://www.brainpop.com/health/diseasesinjuriesandconditions/swineflu/)
 
 ## Local Hackerspaces
 check websites for open days!
