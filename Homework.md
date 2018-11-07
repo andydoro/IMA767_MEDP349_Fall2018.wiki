@@ -55,7 +55,7 @@ Also, you can consider submitting your political artwork to [The Art of Protest]
 * Laura- [Attempted Twitter-Controlled LED](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Attempted-Twitter-API-Serial-Communication-with-Arduino)
 * Alessandra - [Political Art Concepts](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Political-Art-Concept)
 * Vanessa - [Political Art HW](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa's-Political-Art)
-* Scarlett- [Political Art HW] (https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Political-Homework/_edit)
+* Scarlett- [Political Art HW](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Political-Homework/_edit)
 * Jialing - [Political Art proposal](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Political-Art-proposal)
 ## Week 7
 ### due 10/30
