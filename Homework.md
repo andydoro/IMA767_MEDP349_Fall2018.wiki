@@ -55,8 +55,7 @@ Also, you can consider submitting your political artwork to [The Art of Protest]
 * Laura- [Attempted Twitter-Controlled LED](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Attempted-Twitter-API-Serial-Communication-with-Arduino)
 * Alessandra - [Political Art Concepts](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Political-Art-Concept)
 * Vanessa - [Political Art HW](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa's-Political-Art)
-
-
+* Scarlett- [Politcal Art HW] (https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Political-Homework/_edit)
 ## Week 7
 ### due 10/30
 
@@ -87,7 +86,7 @@ Also, you can consider submitting your political artwork to [The Art of Protest]
 * Jialing - [Jialing's Halloween Costume](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Jialing---Halloween-costume)
 * Dongni - [Dongni's Halloween Costume(decoration)](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Dongni_Halloween-Costume(decoration))
 * Sara - [Sara's Astronaut Costume](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/To-Infinity...-And-Beyond!-%5BSara's-Halloween-Costume%5D)
-* Scarlett https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Political-Homework/_edit
+
 ## Week 6
 ### due 10/23
 
