@@ -8,7 +8,7 @@ Among other, more inspirational messages:
 
 > We are the unwilling led by the unqualified to kill the unfortunate to die for the ungrateful
 
-So what would this amount to?  Since I felt galvanized by the midterms, determined to vote and do something no matter HOW difficult voting bureaucracy would be, or how unpleasant the weather was, I thought it'd be neat to create some graphic that synthesizes all of these stylistic influences into something like a sticker.  I'm still working on what the message would be, maybe there would be several, but I enjoy this one:
+So what would this amount to?  Since I felt galvanized by the midterms, determined to vote and do something no matter HOW difficult voting bureaucracy would be, or how unpleasant the weather was, I thought it'd be neat to create some graphic that synthesizes all of these stylistic influences into something like a sticker.  I'm still working on what the message would be, maybe there would be several, but I enjoy this one (as I feel it epitomizes my attitude during midterms very well):
 
 > By the grace of God, they will not stop me
 
