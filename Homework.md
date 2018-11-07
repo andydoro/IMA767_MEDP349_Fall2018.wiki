@@ -53,6 +53,8 @@ Also, you can consider submitting your political artwork to [The Art of Protest]
 
 ### Your Homework
 * Laura- [Attempted Twitter-Controlled LED](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Attempted-Twitter-API-Serial-Communication-with-Arduino)
+* Alessandra - [Political Art Concepts] (https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Political-Art-Concept)
+
 
 ## Week 7
 ### due 10/30
