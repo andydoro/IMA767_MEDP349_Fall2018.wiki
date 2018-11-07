@@ -56,6 +56,7 @@ Also, you can consider submitting your political artwork to [The Art of Protest]
 * Alessandra - [Political Art Concepts](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Political-Art-Concept)
 * Vanessa - [Political Art HW](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa's-Political-Art)
 * Scarlett- [Political Art HW] (https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Political-Homework/_edit)
+* Jialing - [Political Art proposal](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Political-Art-proposal)
 ## Week 7
 ### due 10/30
 
