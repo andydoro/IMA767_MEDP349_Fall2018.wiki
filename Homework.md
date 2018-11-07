@@ -52,7 +52,7 @@ You don't necessarily have to create a working work of art for this assignment (
 Also, you can consider submitting your political artwork to [The Art of Protest](https://ooa.artsathunter.net/event/submissions-due-for-the-art-of-protest/), due November 15.
 
 ### Your Homework
-* 
+* Laura- [Attempted Twitter-Controlled LED](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Attempted-Twitter-API-Serial-Communication-with-Arduino)
 
 ## Week 7
 ### due 10/30
