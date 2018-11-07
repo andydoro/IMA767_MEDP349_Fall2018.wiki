@@ -87,7 +87,7 @@ Also, you can consider submitting your political artwork to [The Art of Protest]
 * Jialing - [Jialing's Halloween Costume](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Jialing---Halloween-costume)
 * Dongni - [Dongni's Halloween Costume(decoration)](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Dongni_Halloween-Costume(decoration))
 * Sara - [Sara's Astronaut Costume](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/To-Infinity...-And-Beyond!-%5BSara's-Halloween-Costume%5D)
-
+* Scarlett https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Political-Homework/_edit
 ## Week 6
 ### due 10/23
 
