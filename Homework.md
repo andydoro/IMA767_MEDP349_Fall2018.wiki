@@ -5,7 +5,7 @@ You must post assignments to the class homework page on the **following Tuesday,
 
 READ: [Physical Computing's Greatest Hits (and Misses)](https://www.tigoe.com/blog/category/physicalcomputing/176/)
 
-Start to consider what you'd like to do for your [final project]((https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Final-Project). Here are [the requirements](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Final-Project).
+Start to consider what you'd like to do for your [final project](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Final-Project). Here are [the requirements](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Final-Project).
   
 Some ways to think of project ideas:
 
