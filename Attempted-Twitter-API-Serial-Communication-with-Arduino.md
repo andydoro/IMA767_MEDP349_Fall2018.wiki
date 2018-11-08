@@ -1,4 +1,4 @@
-For my project I wanted to set up an LED that would blink whenever a tweet with #MAGA was created. I used my twitter development keys to access twitter's API, but unfortunately I wasn't able to establish communicatino between my python code and my arduino.. not sure why.
+For my project I wanted to set up an LED that would blink whenever a tweet with #MAGA was created. I used my twitter development keys to access twitter's API, but unfortunately I wasn't able to establish communicatin between my python code and my arduino.. not sure why.
 
 <a href="https://gist.github.com/laurastephaniecortes/8dad0f55483c2716a6ad8959009668e0"> Python Code </a>
 <br>
