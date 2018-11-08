@@ -60,6 +60,7 @@ Also, you can consider submitting your political artwork to [The Art of Protest]
 * Tanveer - [Political Art Proposal](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer:-Political-Art-Proposal)
 * Sara - [Political Art Idea](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Sara-D's-Political-Art-Idea)
 * Amy - [Political Art Concept](https://github.com/AMJ00/political-art/wiki/Stuart-Hall-Teddy-Bear)
+* Dongni - [Political Art Concept](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Dongni_Politic-Art-Concept)
 
 ## Week 7
 ### due 10/30
