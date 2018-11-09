@@ -36,3 +36,7 @@ Don't expect this to be your magnum opus. You're just scratching the surface of 
 
 3. Build and adjust
    * Build with the pared down version as your initial goal. As you make progress, you'll have a better idea of what's working and what isn't, what you'll have to change or take out, what you can add back in from your original idea, etc. Or your project may go in a completely different direction as you go along, which is totally fine! In other words, iterate, refine, and improve.
+
+## Due Date
+
+Present your project in class on December 12.
