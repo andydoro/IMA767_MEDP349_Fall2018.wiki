@@ -95,6 +95,10 @@ This year's theme: "I AM a Robot"
 ### November 6
 [General Election](https://www.elections.ny.gov/)
 
+### November 10-11
+[SFPC Fall 2018 Student Showcase](https://medium.com/@sfpc/fall-2018-student-showcase-13ab9c1c1e16)  
+[School for Poetic Computation](http://sfpc.io/), West Village
+
 ## December
 
 ### December
@@ -104,3 +108,7 @@ Dyker Heights, Brooklyn
 ### December 1
 [Tech Zine Fair](http://techzinefair.org/)  
 [School for Poetic Computation](http://sfpc.io/), West Village
+
+### December 16-17
+[ITP Winter Show 2018](https://tisch.nyu.edu/itp/events/fall-2018/save-the-date--itp-winter-show-2018-)
+[ITP](https://tisch.nyu.edu/itp), Greenwich Village
