@@ -110,5 +110,5 @@ Dyker Heights, Brooklyn
 [School for Poetic Computation](http://sfpc.io/), West Village
 
 ### December 16-17
-[ITP Winter Show 2018](https://tisch.nyu.edu/itp/events/fall-2018/save-the-date--itp-winter-show-2018-)
+[ITP Winter Show 2018](https://tisch.nyu.edu/itp/events/fall-2018/save-the-date--itp-winter-show-2018-)  
 [ITP](https://tisch.nyu.edu/itp), Greenwich Village
