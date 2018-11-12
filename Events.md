@@ -100,7 +100,7 @@ This year's theme: "I AM a Robot"
 [School for Poetic Computation](http://sfpc.io/), West Village
 
 ### November 18, 4-9pm
-[Weekly Weekly: Neon](https://theweeklyweekly.com/neon/) Closing Reception 
+[Weekly Weekly: Neon](https://theweeklyweekly.com/neon/) Closing Reception  
 623 Bergen St, Prospect Heights
 
 ## December
