@@ -16,7 +16,9 @@ You must post assignments to the class homework page on the **following Tuesday,
 * Why are you interested in it? 
 * Why should other people be interested in it?
 
-**Playtesting:** Bring a mock version of your final project to playtest with your peers. Provide a simple set of instructions on how to use the project if necessary. Come prepared with a series of questions to ask your playtesters after they've used your project.
+**Playtesting:** Bring a mock version of your final project to playtest with your peers. Put together a simple three-dimensional representation of your idea. Use paper, cardboard, fabric and whatever else you can find. Keep it rough and at a low-fidelity to start, and evolve the resolution over time.
+
+Provide a simple set of instructions on how to use the project if necessary. Come prepared with a series of questions to ask your playtesters after they've used your project.
 
 Think of this as a simulation of your final project that exists in the playtester's mind, and you're creating the physical props and environment that will facilitate this simulation. This doesn't have to be a functional prototype, although the closer you can get to the real thing the better. You can fake it using paper or cardboard props or off-the-shelf objects, moving things around by hand and leaving it up to the user's imagination to fill in the blanks, for example. Just make it as close to the actual experience as possible so your playtesters can give you useful feedback. A few examples of how to do this are:
 
