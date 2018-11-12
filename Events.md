@@ -99,6 +99,10 @@ This year's theme: "I AM a Robot"
 [SFPC Fall 2018 Student Showcase](https://medium.com/@sfpc/fall-2018-student-showcase-13ab9c1c1e16)  
 [School for Poetic Computation](http://sfpc.io/), West Village
 
+### November 18, 4-9pm
+[Weekly Weekly: Neon](https://theweeklyweekly.com/neon/) Closing Reception 
+623 Bergen St, Prospect Heights
+
 ## December
 
 ### December
