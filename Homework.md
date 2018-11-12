@@ -3,7 +3,9 @@ You must post assignments to the class homework page on the **following Tuesday,
 ## Week 10
 ### due 11/20
 
-* **READ:** [Five Stages in the Design Thinking Process]9https://www.interaction-design.org/literature/article/5-stages-in-the-design-thinking-process)
+**READ:** 
+* [Five Stages in the Design Thinking Process]9https://www.interaction-design.org/literature/article/5-stages-in-the-design-thinking-process)
+* [SCAMPER](https://www.interaction-design.org/literature/article/learn-how-to-use-the-best-ideation-methods-scamper)
 
 **Final Project Proposal:** Decide on one idea for your final, post a description of it in a new wiki page and post a link to it below. Include a list of supplies needed, a system diagram showing the different technical components of the project and how they talk to each other (a rough sketch is fine), a timeline with goals for each week leading up to final presentations on December 12th. Here are some questions to get you going:
 
