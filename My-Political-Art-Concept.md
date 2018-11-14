@@ -10,4 +10,6 @@ In any countries, when someone is born as a citizen, they take all the rights an
 I wonder, "Should immigration require assimilation when immigrants have no idea if they'll ever be treated equally?"
 
 "They want to vote, but they can't."
-My idea of this project is making a ballot box for non-citizens. They are allowed to vote unofficially. The voting time and process will held the same as the election. This project intends to speak out voices of immigrants and the political system.
+My idea of this project is making poles and ballot boxes for non-citizens. They are allowed to vote unofficially. The voting time and process will held the same as the election. Counting numbers of voters, I'll install a button at the entrance of the pole.
+
+This project intends to show how many numbers of the members in the society are alienated by election but still want to speak out their voice.
