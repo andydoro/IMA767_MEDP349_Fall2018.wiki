@@ -1,1 +1,1 @@
-[Inspiration] (https://vimeo.com/131924632)
+[Inspirated by](https://vimeo.com/131924632)
