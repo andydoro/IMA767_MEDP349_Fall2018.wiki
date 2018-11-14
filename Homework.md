@@ -91,6 +91,7 @@ Also, you can consider submitting your political artwork to [The Art of Protest]
 * Sara - [Political Art Idea](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Sara-D's-Political-Art-Idea)
 * Amy - [Political Art Concept](https://github.com/AMJ00/political-art/wiki/Stuart-Hall-Teddy-Bear)
 * Dongni - [Political Art Concept](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Dongni_Politic-Art-Concept)
+* Gigi - [My Political Art Concept](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/My-Political-Art-Concept)
 
 ## Week 7
 ### due 10/30
