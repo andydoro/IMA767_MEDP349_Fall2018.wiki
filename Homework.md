@@ -61,6 +61,7 @@ DO: any assignments you've missed. Do tutorials that you find interesting. Look 
 
 * Vanessa  - [Final Assignment Ideas](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa's-Final-Assignment-Ideas)
 * Jialing - [Final Project ideas](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Final-Project-idea)
+* [My Final Project Idea] (https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Gigi's-Final-Project-Idea)
 * Alessandra - [Final Project Idea](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Final-Project-Concept)
 
 
