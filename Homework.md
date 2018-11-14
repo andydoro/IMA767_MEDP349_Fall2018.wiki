@@ -63,7 +63,7 @@ DO: any assignments you've missed. Do tutorials that you find interesting. Look 
 * Jialing - [Final Project ideas](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Final-Project-idea)
 * Gigi - [My Final Project idea](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Gigi's-Final-Project-Idea)
 * Alessandra - [Final Project Idea](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Final-Project-Concept)
-
+* Amy - [Final Project Idea](https://github.com/AMJ00/final-project/wiki/final-project-concept)
 
 ## Week 8
 ### due 11/6
