@@ -1,0 +1,1 @@
+[Final project ideas (posted on my site blog)](https://b0redombusters.wordpress.com/2018/11/14/final-project-ideas/)
