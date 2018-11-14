@@ -1,4 +1,4 @@
-## IDEA/Concept
+## Idea/Concept
 ### I knew I wanted to do a Morse Code based pattern that spelled something out. I didn't want to do a simple one LED circuit. So I spent 7 hours wiring my LED lights and making sure they turned on and off in the right pattern.
 
 <br>
