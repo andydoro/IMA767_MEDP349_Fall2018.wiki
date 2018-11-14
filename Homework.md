@@ -65,6 +65,8 @@ DO: any assignments you've missed. Do tutorials that you find interesting. Look 
 * Alessandra - [Final Project Idea](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Final-Project-Concept)
 * Amy - [Final Project Idea](https://github.com/AMJ00/final-project/wiki/final-project-concept)
 * Tanveer -[Final Ideas](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer:-Final-Project-Ideas)
+* Atimu - [Final Project Ideas](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Final-Project-Ideas)
+
 ## Week 8
 ### due 11/6
 
@@ -92,6 +94,7 @@ Also, you can consider submitting your political artwork to [The Art of Protest]
 * Amy - [Political Art Concept](https://github.com/AMJ00/political-art/wiki/Stuart-Hall-Teddy-Bear)
 * Dongni - [Political Art Concept](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Dongni_Politic-Art-Concept)
 * Gigi - [My Political Art Concept](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/My-Political-Art-Concept)
+* Atimu - [Political Art Concept ](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/P0litical-Art)
 
 ## Week 7
 ### due 10/30
