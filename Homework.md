@@ -66,7 +66,7 @@ DO: any assignments you've missed. Do tutorials that you find interesting. Look 
 * Amy - [Final Project Idea](https://github.com/AMJ00/final-project/wiki/final-project-concept)
 * Tanveer -[Final Ideas](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer:-Final-Project-Ideas)
 * Atimu - [Final Project Ideas](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Final-Project-Ideas)
-* Scarlett - [Final Project Ideas] (https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Final-Ideas)
+* Scarlett - [Final Project Ideas](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Final-Ideas)
 
 ## Week 8
 ### due 11/6
