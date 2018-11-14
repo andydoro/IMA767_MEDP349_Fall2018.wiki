@@ -4,8 +4,7 @@ Constellation Dress
 
 Ideas for Chessboard mapping:
 
-Uses pressure sensors and Processing applet to track movement which can be viewed on computer:
-http://www.kobakant.at/DIY/?p=567
+[Uses pressure sensors and Processing applet to track movement which can be viewed on computer](http://www.kobakant.at/DIY/?p=567)
 
 
 Ideas for Constellation Dress:
