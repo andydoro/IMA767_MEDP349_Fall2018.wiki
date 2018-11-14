@@ -60,7 +60,7 @@ DO: any assignments you've missed. Do tutorials that you find interesting. Look 
 ### Your Homework
 
 * Vanessa  - [Final Assignment Ideas](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa's-Final-Assignment-Ideas)
-* Jialing - [Final Project idea](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Final-Project-idea)
+* Jialing - [Final Project ideas](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Final-Project-idea)
 
 
 
