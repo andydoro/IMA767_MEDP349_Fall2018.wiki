@@ -28,6 +28,12 @@ Think of this as a simulation of your final project that exists in the playteste
 * Have the user use your prototype using the same gestures and movements as if they were using a functional version.
 * Show, don't tell. You can fill in the blanks by narrating the experience but if it's meant to be a visual experience, show. If it's auditory, play sounds. If there is physical feedback, recreate this somehow.
 
+Be prepared to do a five minute presentation explaining your concept, inspiration, how it will work technically, etc. Visuals are helpful! Then we'll do five minutes of paper playtesting.
+
+### Your Homework
+
+* 
+
 ## Week 9
 ### due 11/13
 
