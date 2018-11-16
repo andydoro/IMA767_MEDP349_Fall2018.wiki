@@ -30,6 +30,10 @@ Gagosian, Chelsea
 [James Clar, The World Never Ends](http://www.janelombardgallery.com/current/)  
 [Jane Lombard](http://www.janelombardgallery.com/), Chelsea
 
+### September 12 - November 30
+[Andrew Demirjian: pause+rewind+connect+combine+sequence+delay+repeat](http://newmediartspace.info/exhibitions/2018_andrew_demirjian_pause/)  
+[New Media Artspace](http://newmediartspace.info/), Murray Hill
+
 ### September 13
 [NY Primary Election](https://www.elections.ny.gov/)
 
