@@ -1,1 +1,1 @@
-[Final Project Proposal post](https://wordpress.com/post/b0redombusters.wordpress.com/105)
+[Final Project Proposal post](https://b0redombusters.wordpress.com/2018/11/21/final-project-proposal/)
