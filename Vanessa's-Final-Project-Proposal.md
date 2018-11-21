@@ -39,5 +39,5 @@ One way to figure this out is to reach out to the maker. Since she lives in Broo
 
 > I'd look into [copper tape](https://www.adafruit.com/product/1128) (which is what Ariel is using) as well besides conductive ink/paint. You should be able to create a series of switches for each page. The open page would have an open switch, so you could use that to have the Arduino "turn on" that pages scene. 
 
-FSRs, speakers, flat keypads [like this](https://www.adafruit.com/product/419), even little OLED screens could all work!
+> FSRs, speakers, flat keypads [like this](https://www.adafruit.com/product/419), even little OLED screens could all work!
 
