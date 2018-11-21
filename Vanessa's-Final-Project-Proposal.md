@@ -39,5 +39,7 @@ One way to figure this out is to reach out to the maker. Since she lives in Broo
 
 > I'd look into [copper tape](https://www.adafruit.com/product/1128) (which is what Ariel is using) as well besides conductive ink/paint. I know you said you didn't like the look of the copper tape but you could make it pretty small, or even cut designs into it to hide it as a decorative effect. You should be able to create a series of switches for each page. The open page would have an open switch, so you could use that to have the Arduino "turn on" that pages scene. 
 
+> A nice idea to try to contact Ariel. Perhaps you can ask her why she went with a light sensor on Behemoth rather than simple switches to detect pages.
+
 > FSRs, speakers, flat keypads [like this](https://www.adafruit.com/product/419), even little OLED screens could all work!
 
