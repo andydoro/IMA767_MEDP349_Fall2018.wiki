@@ -1,5 +1,18 @@
 You must post assignments to the class homework page on the **following Tuesday, 11pm** before class. Bring your work to class each week and be prepared to talk about it. For each week an assignment is late, 10 points will be deducted from its grade. If you are submitting homework late, let me know by email so that I can give you credit.
 
+## Week 11
+### due 11/27
+
+**Final Project Update:** Based on the feedback you received in class, update your project description and project plan. Continue to make significant progress on your final project. 
+
+* Document whatever progress you make with your project and include that in your post. For example, if you bought parts, include photos / documentation / tutorials. If you build any prototypes, include code, photos, video, etc. I recommend working on each component separately, making sure you have them working, then combining them together. What have you got working? What are you having trouble getting to work?
+
+* Come to class prepared to provide an update on your project. Come with questions for the class so we can help with whatever your trouble areas are. Are you getting stuck on a technical issue or design question? Use the [Issues section](https://github.com/andydoro/IMA767_MEDP349_Fall2018/issues) to ask for advice.
+
+### Your Homework
+* 
+
+
 ## Week 10
 ### due 11/20
 
