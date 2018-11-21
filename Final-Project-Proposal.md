@@ -51,6 +51,6 @@ November 28 - set up bluefruit feather M0 and featherwing NPXL8 to neopixels
 December 5 - program max patch to connect with arduino via OSC
 December 12 - finish!
 
-
+> This sounds great, and complicated! I'll go over Bluetooth LE with the Arduino today. What is the Processing sketch doing in this case?
 
 
