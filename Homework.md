@@ -47,6 +47,7 @@ Think of this as a simulation of your final project that exists in the playteste
 
 * Vanessa- [Final Project Proposal](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa's-Final-Project-Proposal)
 * Atimu- [RC Car Project Proposal](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/RC-Car-Project-Proposal)
+* Alessanda - [Meditation Space with Brain Controlled LEDs](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Final-Project-Proposal)
 
 ## Week 9
 ### due 11/13
