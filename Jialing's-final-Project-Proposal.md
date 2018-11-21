@@ -2,5 +2,5 @@ For my final project, I want to recreate the game 'color name illusion'. For my 
   ![](http://photos1.blogger.com/blogger/7379/3031/1600/colortest.gif)</br>
 
 Supplies:
--display screen to display the words
--few physical buttons 
+<br>-display screen to display the words</br>
+<br>-few physical buttons</br>
