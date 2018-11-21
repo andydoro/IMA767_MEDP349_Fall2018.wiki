@@ -4,3 +4,5 @@ For my final project, I want to recreate the mind game 'Stroop Effect'. Accordin
 Supplies:
 <br>-display screen to display the words</br>
 <br>-few physical buttons</br>
+
+> Cool! I would recommend light-up [arcade buttons](https://www.adafruit.com/category/757)
