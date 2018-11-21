@@ -1,0 +1,3 @@
+For my final project, I will make an interactive instrument to generate sound using ultrasonic sensor/light sensor and LEDs. My experience of learning flute was inspiration behind this project. Usually playing an instrument needs to be learned, but this project challenges the belief that playing an instrument is difficult.
+
+By putting hands in the air of the project without touching it, the audience will be able to play my project. LEDs will light up when the project is being played. Different sound will be played, depending on the distance between the project and the hands of the audience.
