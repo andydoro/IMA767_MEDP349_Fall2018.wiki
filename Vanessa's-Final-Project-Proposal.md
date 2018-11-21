@@ -36,3 +36,8 @@ Anyone who reads can use it and interact with it. There’s no specific target a
 This is the part I honestly haven’t figured out. I don’t completely understand how to wire the project. Therefore, my first step would be to experiment with the paint and the wires with some test papers. It seems like a difficult product to put together. I would also have to worry about the aesthetics- in my version, I don’t want wires that are so prominent in the back of each page in Ariel Cotton’s books. 
 
 One way to figure this out is to reach out to the maker. Since she lives in Brooklyn, I may have a more intimate way of figuring out how to wire the whole book! If that doesn’t work out, I’ll certainly have to figure out it out completely by experimentation and research.
+
+> I'd look into [copper tape](https://www.adafruit.com/product/1128) (which is what Ariel is using) as well besides conductive ink/paint. You should be able to create a series of switches for each page. The open page would have an open switch, so you could use that to have the Arduino "turn on" that pages scene. 
+
+FSRs, speakers, flat keypads [like this](https://www.adafruit.com/product/419), even little OLED screens could all work!
+
