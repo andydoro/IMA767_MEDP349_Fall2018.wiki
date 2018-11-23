@@ -52,5 +52,5 @@ December 5 - program max patch to connect with arduino via OSC
 December 12 - finish!
 
 > This sounds great, and complicated! I'll go over Bluetooth LE with the Arduino today. What is the Processing sketch doing in this case?
-
+>> Well - two things. 1.Processing has both OSC and Arduino libraries and from what I gather online it is easier to use with a microcontroller than Max MSP. 2. Generative data visualizations are 1000000x easier to code in Processing than they are in Max MSP. 
 
