@@ -117,6 +117,10 @@ Dyker Heights, Brooklyn
 [Tech Zine Fair](http://techzinefair.org/)  
 [School for Poetic Computation](http://sfpc.io/), West Village
 
+### December 14, 5-7pm
+[i-Art Showcase](http://i-art.us/)  
+Black Box Gallery, HN 543, Hunter College
+
 ### December 16-17
 [ITP Winter Show 2018](https://tisch.nyu.edu/itp/events/fall-2018/save-the-date--itp-winter-show-2018-)  
 [ITP](https://tisch.nyu.edu/itp), Greenwich Village
