@@ -9,6 +9,13 @@ These evaluations will be conducted online and are **anonymous**. Log in one of 
 * Smartphone: [www.hunter.cuny.edu/mobilete](www.hunter.cuny.edu/mobilete)
 * Computer: [www.hunter.cuny.edu/te](www.hunter.cuny.edu/te)
 
+## Week 12
+### due 12/4
+
+**User Testing:** Bring in a working prototype of your final project that you can test with your classmates. We will spend next class user testing each project in pairs and providing feedback. Ideally your project will be nearly done by next week so the following week you can focus on fine tuning/finishing touches as well as documentation. Come prepared with questions to ask your user testers to help get the kind of feedback you're looking for and address any issues you're having. 
+
+**Final Project Update:** Document any progress in a wiki post- any issues you're having, any changes to your idea, next steps, etc. 
+
 ## Week 11
 ### due 11/27
 
