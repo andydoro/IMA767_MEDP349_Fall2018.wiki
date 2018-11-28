@@ -29,7 +29,7 @@ These evaluations will be conducted online and are **anonymous**. Log in one of 
 * Come to class prepared to provide an update on your project. Come with questions for the class so we can help with whatever your trouble areas are. Are you getting stuck on a technical issue or design question? Use the [Issues section](https://github.com/andydoro/IMA767_MEDP349_Fall2018/issues) to ask for advice.
 
 ### Your Homework
-* 
+* [Eddy](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Project-updates)
 
 
 ## Week 10
