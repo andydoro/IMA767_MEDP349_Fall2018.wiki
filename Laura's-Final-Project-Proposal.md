@@ -2,7 +2,7 @@
 <p> Of all the Arduino projects I've completed this semester, the two that intrigued to me the most were the <a href="https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Temperature-and-Humidity-Displayed-with-Liquid-Crystal"> LCD thermometer </a> and my failed attempt at a <a href="https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Attempted-Twitter-API-Serial-Communication-with-Arduino"> Twitter controlled LED. </a> <br>
 For my final project, I want to create something that combines and improves these two concepts. I am planning to make an LED Subway clock which is connected to the MTA's open API. The clock will look like a mini-version of the clocks in actual subway stations and will display the remaining time.<br> Although many similar iterations of this project have been done before, I intend to make mine unique and increase engagement by allowing the user to cycle between different subway lines--something I haven't seen done with this project before. <br><br> **Side note** Actual Subway clocks are slowly being changed from LED displays to LCD, I am electing to use an LED display for aesthetic purposes.<br>
 <h2> Materials Purchased: </h2><br>
-(I am currently waiting on the arrival of these items)
+<i>(I am currently waiting on the arrival of these items)</i><br>
 1.<a href="https://www.adafruit.com/product/555"> LED Display </a><br>
 2.<a href="https://www.adafruit.com/product/2999"> Wifi Breakout (to connect Arduino to internet) </a><br>
 3.<a href="https://www.adafruit.com/product/2077"> Proto Shield </a><br><br>
