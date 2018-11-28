@@ -9,8 +9,10 @@ For my final project, I want to create something that combines and improves thes
 <b> Materials Already Owned: </b> <br>
 1. Arduino Uno<br>
 2. Soldering Iron<br>
-3. Appropriate wires, resistors, etc.
-   
+3. Appropriate wires, resistors, etc.<br>
+
+<br>
+
 > The WiFi module you've picked out: "Right now the Atmel-supplied library works great with Arduino M0's and M4s but does not work on Uno (328P) and may not work on other Arduinos." So you'll need to get an M0 or M4 powered Arduino. I'd recommend the [Feather M0 ATWINC1500](https://www.adafruit.com/product/3010) as it's essentially an M0 Arduino with the ATWINC module attached.
 
 > Cool! I like internet connected displays. I was able to follow the directions for this project and get it working: https://github.com/chris-griffin/real-time although it's a bit chunky.
