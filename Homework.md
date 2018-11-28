@@ -26,11 +26,12 @@ These evaluations will be conducted online and are **anonymous**. Log in one of 
 
 * Document whatever progress you make with your project and include that in your post. For example, if you bought parts, include photos / documentation / tutorials. If you build any prototypes, include code, photos, video, etc. I recommend working on each component separately, making sure you have them working, then combining them together. What have you got working? What are you having trouble getting to work?
 
-* Come to class prepared to provide an update on your project. Come with questions for the class so we can help with whatever your trouble areas are. Are you getting stuck on a technical issue or design question? Use the [Issues section](https://github.com/andydoro/IMA767_MEDP349_Fall2018/issues) to ask for advice.
+* Come to class prepared to provide an update on your project. Come with questions for the class so we can help with whatever your trouble areas are. Are you getting stuck on a technical issue or design question? Use the [Issues section](https://github.com/andydoro/IMA767_MEDP349_Fall2018/issues) to ask for advice. [Va
 
 ### Your Homework
 * [Eddy](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Project-updates)
 * [Dongni](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Final-Project-Idea&-Progress)
+* [Vanessa](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa's-Final-Project-Update-1)
 
 
 ## Week 10
