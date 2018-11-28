@@ -5,4 +5,5 @@
 * I'm building a model of a pig jumping off a truck with painted(or printed) cardboard. The pig jumps when people get close to it. Right now I am using an ultrasonic sensor to control a servo motor, effect isn't ideal, I'm looking forward to improving it.
 https://youtu.be/URw2m2_ILvQ
 
-* Here is a gif. I made based on that photo![](https://static1.squarespace.com/static/548b528ce4b0a90d5ce142a3/5bfc2c1488251b85d90c91b8/5bfc367baa4a997b55feaf0c/1543260642286/Hello_compressed.gif?format=2500w)
+* Here is a gif. I made based on that photo https://imgur.com/a/dizcK1U
+![](https://imgur.com/a/dizcK1U)
