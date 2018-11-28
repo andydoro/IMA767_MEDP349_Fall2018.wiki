@@ -45,3 +45,7 @@ You have two options when it comes to uploading and sharing your code. I would h
 
 1. [Managing Files in a Github Repository](https://help.github.com/categories/managing-files-in-a-repository/)
 2. [GitHub Gists](https://gist.github.com/)
+
+## Further Tips
+
+[Make: Capturing Your Project](https://makershare.com/learning/workshops/capturing-your-project/)
