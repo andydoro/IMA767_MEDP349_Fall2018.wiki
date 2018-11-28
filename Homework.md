@@ -30,6 +30,7 @@ These evaluations will be conducted online and are **anonymous**. Log in one of 
 
 ### Your Homework
 * [Eddy](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Project-updates)
+* [Dongni](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Final-Project-Idea&-Progress)
 
 
 ## Week 10
