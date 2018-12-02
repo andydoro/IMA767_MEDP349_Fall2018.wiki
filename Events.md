@@ -113,6 +113,10 @@ This year's theme: "I AM a Robot"
 [Dyker Lights](http://www.newyorkertips.com/dyker-heights/)  
 Dyker Heights, Brooklyn
 
+### December 1-31
+[Dataatadata](https://www.theinvisibledog.org/all/2018/12/1/dataatadata-everything-and-nothing-chris-klapper-patrick-gallagher)  
+[Invisible Dog](https://www.theinvisibledog.org/), Boerum Hill
+
 ### December 1
 [Tech Zine Fair](http://techzinefair.org/)  
 [School for Poetic Computation](http://sfpc.io/), West Village
