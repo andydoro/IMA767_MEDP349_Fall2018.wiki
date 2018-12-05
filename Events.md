@@ -121,6 +121,11 @@ Dyker Heights, Brooklyn
 [Tech Zine Fair](http://techzinefair.org/)  
 [School for Poetic Computation](http://sfpc.io/), West Village
 
+
+### December 10 - February 1, 2019
+[voidAwake (){](http://www.newmediartspace.info/exhibitions/2019_voidawake/)  
+[New Media Artspace](http://newmediartspace.info/), Murray Hill
+
 ### December 14, 5-7pm
 [i-Art Showcase](http://i-art.us/)  
 Black Box Gallery, HN 543, Hunter College
