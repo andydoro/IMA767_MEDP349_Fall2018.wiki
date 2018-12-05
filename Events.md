@@ -121,6 +121,9 @@ Dyker Heights, Brooklyn
 [Tech Zine Fair](http://techzinefair.org/)  
 [School for Poetic Computation](http://sfpc.io/), West Village
 
+### December 9, 6-9pm
+[ITP NIME 2018](https://www.facebook.com/events/880058752384958/)  
+[The Paper Box](http://thepaperbox.nyc/), Bushwick
 
 ### December 10 - February 1, 2019
 [voidAwake (){](http://www.newmediartspace.info/exhibitions/2019_voidawake/)  
