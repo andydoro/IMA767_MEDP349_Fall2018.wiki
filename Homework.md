@@ -6,8 +6,8 @@ You must post assignments to the class homework page on the **following Tuesday,
 The evaluation period will be held until **Thursday, December 13th**  
 
 These evaluations will be conducted online and are **anonymous**. Log in one of two ways using your Hunter netID and password:
-* Smartphone: [www.hunter.cuny.edu/mobilete](www.hunter.cuny.edu/mobilete)
-* Computer: [www.hunter.cuny.edu/te](www.hunter.cuny.edu/te)
+* Smartphone: [www.hunter.cuny.edu/mobilete](http://www.hunter.cuny.edu/mobilete)
+* Computer: [www.hunter.cuny.edu/te](http://www.hunter.cuny.edu/te)
 
 ## Week 13
 ### due 12/11
