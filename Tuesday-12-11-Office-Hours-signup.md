@@ -1,3 +1,5 @@
+meeting in HN478 Physical Computing Lab
+
 sign up for a 15-minute session starting at 6pm
 
 * 6.00pm - your name here
