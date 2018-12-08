@@ -5,3 +5,7 @@ sign up for a 15-minute session starting at 6pm
 * 6.30pm -
 * 6.45pm -
 * 7.00pm -
+* 7.15pm - 
+* 7.30pm -
+* 7.45pm -
+* 8.00pm -
