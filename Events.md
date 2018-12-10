@@ -121,7 +121,7 @@ Dyker Heights, Brooklyn
 [Tech Zine Fair](http://techzinefair.org/)  
 [School for Poetic Computation](http://sfpc.io/), West Village
 
-### December 4
+### December 4 - February 24, 2019 
 [Julio Le Parc 1959](https://www.metmuseum.org/exhibitions/listings/2018/julio-le-parc-1959)  
 [Met Breuer](https://www.metmuseum.org/visit/met-breuer), UES
 
