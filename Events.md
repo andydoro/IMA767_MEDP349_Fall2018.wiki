@@ -121,6 +121,10 @@ Dyker Heights, Brooklyn
 [Tech Zine Fair](http://techzinefair.org/)  
 [School for Poetic Computation](http://sfpc.io/), West Village
 
+### December 4
+[Julio Le Parc 1959](https://www.metmuseum.org/exhibitions/listings/2018/julio-le-parc-1959)  
+[Met Breuer](https://www.metmuseum.org/visit/met-breuer), UES
+
 ### December 9, 6-9pm
 [ITP NIME 2018](https://www.facebook.com/events/880058752384958/)  
 [The Paper Box](http://thepaperbox.nyc/), Bushwick
