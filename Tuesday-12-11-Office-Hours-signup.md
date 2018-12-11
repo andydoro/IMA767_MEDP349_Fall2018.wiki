@@ -9,5 +9,5 @@ sign up for a 15-minute session starting at 6pm
 * 7.00pm -
 * 7.15pm - Sara
 * 7.30pm -
-* 7.45pm -
+* 7.45pm - Jialing
 * 8.00pm -
