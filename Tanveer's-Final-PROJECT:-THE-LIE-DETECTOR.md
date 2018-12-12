@@ -1,5 +1,7 @@
 # THE LIE DETECTOR
 
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/5vxaBiK"><a href="//imgur.com/5vxaBiK"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+
 ## Ask your friends questions with _THE LIE DETECTOR_ **
 
 My current and final project **THE LIE DETECTOR. **
