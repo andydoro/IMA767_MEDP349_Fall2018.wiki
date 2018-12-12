@@ -27,14 +27,35 @@ And the many, many other website bookmarks I tore through trying to find the nec
 
 ## Process
 ![Schematics](https://i.imgur.com/m4F99WT.png)
-This schematic has a few liberties taken, since TinkerCAD does not have an LED matrix OR joystick to choose from its circuit simulator.  Please pretend that the four red LEDs are an LED matrix, and that the two potentiometers are a joystick.  The wiring is somewhat different in the actual project, since I'm using a protoshield to connect everything together (as recommended by Andy).  The protoshield has another line of ground and 5V pins to connect to, which significantly cleaned up the final wiring.
+This schematic has a few liberties taken, since TinkerCAD does not have an LED matrix OR joystick to choose from its circuit simulator.  Please pretend that the four red LEDs are an LED matrix, and that the two potentiometers are a joystick.  The wiring is somewhat different in the actual project, since I'm using a protoshield to connect everything together (as recommended by Professor Andy).  The protoshield has another line of ground and 5V pins to connect to, which significantly cleaned up the final wiring.
 
-![Arduino UNO without protoshield.](https://i.imgur.com/6uswiKMm.jpg)  
-You can see the initial planning of the wiring here.  The wires in this image connect to the joystick, which was the first part of my project I decided to tackle.  As it turns out, connecting the desired inputs and outputs from the joystick to the random arrow directions was by far the trickiest part of the project.  The main goals I wanted to achieve with the joystick were conceptually straightforward 
+![UNO on mounting board.](https://i.imgur.com/OhJXcABm.jpg)
 
-## Changes From First Proposal
+![Arduino UNO without protoshield.](https://i.imgur.com/6uswiKMm.jpg) 
+ 
+You can see the initial planning of the wiring here.  The wires in this image connect to the joystick, which was the first part of my project I decided to tackle.  As it turns out, connecting the desired inputs and outputs from the joystick to the random arrow directions was by far the trickiest part of the project.  The main goals I wanted to achieve with the joystick were conceptually straightforward: I wanted the users to push the joystick in the direction chosen by the program, and have that input read as a "matching" (good!) or "not matching" (bad!) input.  The coding for this part was more difficult than its deceptively simple setup.
+
+![Tinkersphere haul](https://i.imgur.com/7bPKlOrm.jpg)
+
+Above is part of my haul from Tinkersphere!  After I got the code for random arrow directions squared away and linked the joystick, I was ready to move onto the next part: connecting it all to the LED matrix.  I knew presentation was important for this project, so I bought a small project box and board to mount my UNO and matrix on.  As you can see in the above picture, the protoboard also came with a mini breadboard which proved helpful when connecting the LED matrix to the UNO.  I went back and forth with whether or not I wanted to solder the LED matrix to the protoboard, but I thought it would be better for gameplay to have the joystick, UNO, and matrix spread out somewhat.  I thought it all filled the mounting board better, and that the blinking lights from the UNO would visually conflict with the matrix less.
+
+![The mount board.](https://i.imgur.com/B2tHq61m.jpg)
+
+![All of the stuff in the project box.](https://i.imgur.com/NQLcZZ5m.jpg)
+
+I had to install a lot of libraries to find the one that would give me the results I wanted.  A few third party LED libraries, like LEDControl, gave me weird patterns with my matrix.  You can see the first run of this test code in the video linked below, "LED First Demo."  However, Professor Andy was kind enough to lend me his own LED matrix, [which is compatible with Adafruit's I2C library.](https://learn.adafruit.com/adafruit-led-backpack/bi-color-8x8-matrix)  Once I was using a better-recognized (and probably more up-to-date) library, the demos for the matrix ran without an issue.  Using an online byte array generator, I drew the arrows I wanted to have for the matrix and copied the corresponding code from the website (thought I bookmarked it, but I'll link as soon as I find it).  With Professor Andy's help, I merged the LED code with the joystick code to get the gameplay demo linked below, "Gameplay Demo With Music."
+
+## Video Demos & Links
+[FINAL PROJECT CODE](link)
+
+[LED First Demo](https://youtu.be/1i9OVW6RQOM)
+
+[LED Demo With Arrows](https://youtu.be/2D5j6HWCMsA)
+
+[Gameplay Demo With Music](https://youtu.be/sIciwkI6G0o)
 
 ## Issues
 
-## Takeaways
 
+## Takeaways
+Pending.
