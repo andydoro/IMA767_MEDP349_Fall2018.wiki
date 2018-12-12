@@ -1,6 +1,8 @@
-#EEG Controlled Neopixels
+# EEG Controlled Neopixels
+This is an extremely less complicated version than the one I intended to do. I might bring more stuff into class to make up for not being able to figure out the IOT stuff, but this is what I have so far. 
 
 ## Code
+
 Gist: https://gist.github.com/avertrees/ebd5a62f8494d653866b58a3612da164#file-finalgist
 
 ## Parts
