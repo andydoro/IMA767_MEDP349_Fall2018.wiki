@@ -28,7 +28,7 @@ DO:
     * Bring your final project to class next week and be prepared to show and talk about it. Plan to spend about 5 minutes talking about your project. We'll spend a few minutes using/experiencing your project, and the rest of the time will be feedback/discussion. It's up to you whether you want to start with presenting your project or talking about it. 
 
 ### Your Homework
-* [LIE DETECTOR-FINAL](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer's-Final-PROJECT:-THE-LIE-DETECTOR)
+* [TANVEER-THE LIE DETECTOR FINAL](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer's-Final-PROJECT:-THE-LIE-DETECTOR)
 
 ## Week 12
 ### due 12/4
