@@ -26,6 +26,11 @@ A lot of forums and materials were really helpful in making this project happen,
 And the many, many other website bookmarks I tore through trying to find the necessary libraries, syntax, functions, and information I needed to make Dance Bop. I would link them here, but a lot of the resources consulted (like music visualizer tutorials, discarded third-party LED libraries, and etc.) ended up not being used in the final product.  For brevity's sake I'll omit them here, but I'll happily link if anyone wants the whole shebang.
 
 ## Process
+![Schematics](https://i.imgur.com/m4F99WT.png)
+This schematic has a few liberties taken, since TinkerCAD does not have an LED matrix OR joystick to choose from its circuit simulator.  Please pretend that the four red LEDs are an LED matrix, and that the two potentiometers are a joystick.  The wiring is somewhat different in the actual project, since I'm using a protoshield to connect everything together (as recommended by Andy).  The protoshield has another line of ground and 5V pins to connect to, which significantly cleaned up the final wiring.
+
+![Arduino UNO without protoshield.](https://i.imgur.com/6uswiKMm.jpg)  
+You can see the initial planning of the wiring here.  The wires in this image connect to the joystick, which was the first part of my project I decided to tackle.  As it turns out, connecting the desired inputs and outputs from the joystick to the random arrow directions was by far the trickiest part of the project.  The main goals I wanted to achieve with the joystick were conceptually straightforward 
 
 ## Changes From First Proposal
 
