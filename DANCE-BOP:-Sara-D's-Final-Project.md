@@ -46,7 +46,7 @@ Above is part of my haul from Tinkersphere!  After I got the code for random arr
 I had to install a lot of libraries to find the one that would give me the results I wanted.  A few third party LED libraries, like LEDControl, gave me weird patterns with my matrix.  You can see the first run of this test code in the video linked below, "LED First Demo."  However, Professor Andy was kind enough to lend me his own LED matrix, [which is compatible with Adafruit's I2C library.](https://learn.adafruit.com/adafruit-led-backpack/bi-color-8x8-matrix)  Once I was using a better-recognized (and probably more up-to-date) library, the demos for the matrix ran without an issue.  Using an online byte array generator, I drew the arrows I wanted to have for the matrix and copied the corresponding code from the website (thought I bookmarked it, but I'll link as soon as I find it).  With Professor Andy's help, I merged the LED code with the joystick code to get the gameplay demo linked below, "Gameplay Demo With Music."
 
 ## Video Demos & Links
-[FINAL PROJECT CODE](link)
+[FINAL PROJECT CODE](https://gist.github.com/sdaless/37e5f19c42609c7da568c773657d8ed6)
 
 [LED First Demo](https://youtu.be/1i9OVW6RQOM)
 
@@ -55,7 +55,7 @@ I had to install a lot of libraries to find the one that would give me the resul
 [Gameplay Demo With Music](https://youtu.be/sIciwkI6G0o)
 
 ## Issues
-
+Pending.
 
 ## Takeaways
 Pending.
