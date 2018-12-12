@@ -5,9 +5,10 @@
 First, I had to run this flask app form my own localhost:5000, then I used a program called ngrok which turned my computers localhost into a public URL... thennnnnn I pointed my Arduino code to this URL to begin parsing the train Data.<br>
 <h2> Step 2: Parsing Time! </h2>
 The ArduinoJson library I used made this process extremely simple, the program ArduinoJson Assistant essentially did most of the parsing work for me by analyzing the structure of the MTA Json. Side note- I also used an API for the current time so I could write an equation to find the minutes until the next train.
+Fortunately, the clock seems quite accurate when compared to the SubwayTime MTA app with a few small buggy-exceptions:
 <br>
 <a href="https://gist.github.com/laurastephaniecortes/d16db6a0596cbba966f388ec2a717c09"> My Code </a><br>
-<b>***BUGS *** </b>sometimes,  after the train is 0 mins away, the time will display as '-1 mins', also---if the code runs for a long time without resetting it will add an extra 's' to mins.. this is fixed by pressing the reset button on the ESP8266.<br>
+<b>***BUGS *** </b>sometimes,  after the train is 0 mins away, the time will briefly display as '-1 mins', also---if the code runs for a long time without resetting it will add an extra 's' to mins.. this is fixed by pressing the reset button on the ESP8266.<br>
 <h2> Step 3: Wiring! </h2>
 I am using the 3V power supply form the ESP8266 to power the LCD--it is wired thusly:<br>
 
