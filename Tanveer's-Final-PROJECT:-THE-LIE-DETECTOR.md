@@ -1,6 +1,6 @@
 # THE LIE DETECTOR
 
-## **Have you ever wanted to beat a polygraph or ask a person you know..some questions? **
+## Ask your friends questions with _THE LIE DETECTOR_ **
 
 My current and final project **THE LIE DETECTOR. **
 
@@ -13,7 +13,7 @@ Here is a link to the code:
 https://gist.github.com/tanveeralam1/d4e934fc384dcedbb2e6cef625480af9
 
 Link to the basic wiring:
-
+https://cdn.shopify.com/s/files/1/0100/6632/files/PulseSensor_Speaker_bb_61a0333f-e868-4123-961d-7456a31fa928_1024x1024.png?v=1510863829
 ***
 
 ## Materials
