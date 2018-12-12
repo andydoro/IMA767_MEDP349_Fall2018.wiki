@@ -30,6 +30,7 @@ DO:
 ### Your Homework
 * [TANVEER-THE LIE DETECTOR FINAL](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer's-Final-PROJECT:-THE-LIE-DETECTOR)
 * [Alessandra's EEG Neopixels](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/EEG-Controlled-LED-Strips)
+* [Laura - Live Mini Subway Countdown Clock!](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Mini-Subway-Clock-using-Feather-Huzzah-ESP8266)
 
 ## Week 12
 ### due 12/4
