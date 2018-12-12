@@ -29,6 +29,7 @@ DO:
 
 ### Your Homework
 * [TANVEER-THE LIE DETECTOR FINAL](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer's-Final-PROJECT:-THE-LIE-DETECTOR)
+* [Alessandra's EEG Neopixels](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/EEG-Controlled-LED-Strips)
 
 ## Week 12
 ### due 12/4
@@ -38,7 +39,8 @@ DO:
 **Final Project Update:** Document any progress in a wiki post- any issues you're having, any changes to your idea, next steps, etc.  Ask for advice on technical issues in the [Issues section](https://github.com/andydoro/IMA767_MEDP349_Fall2018/issues)
 
 ### Your Homework
-* 
+* * [Alessandra's EEG Neopixels](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/EEG-Controlled-LED-Strips)
+
 
 ## Week 11
 ### due 11/27
