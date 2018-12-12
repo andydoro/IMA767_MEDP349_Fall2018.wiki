@@ -27,6 +27,20 @@ https://cdn.shopify.com/s/files/1/0100/6632/files/PulseSensor_Speaker_bb_61a0333
 
 
 ***
+## Things I Learned
+
+I did some research on how a Lie Detector works to base some of my functionality for that as well as common devices that take in your heartbeat. One of the things I remember is how many Apple Watches, and wear-ables always try to tell you your pulse, which seems to be an intriguing detail for people to know.
+
+A polygraph assumes that the person who answers the questions will have a change in physchological state when using the polygraph, usually the polygraph will first ask regular questions to gauge where your baseline is. They then ask varied questions from which they can detect a shift from the baseline.
+
+A typical polygraph takes in your breathing, blood pressure, heart, and perspiration rates, for our project, only heart was taken, but that too is a significant measurement and indicator of many things.
+
+The pulse sensor used in this project and uses an infrared light, and checks how much of it is reflected by the blood in the fingertip. 
+
+Since, when your heart pumps blood, your blood pressure rises for a short second, the infrared light is also reflected in your finger tip because of this phenomenon, and passes the detection into its sensor. 
+
+***
+
 ## Process
 
 I was mainly inspired by watching a lot of crime tv shows to make a lie detector, but also I remembered a TV Show, where individuals were asked questions by friends, and were checked by a lie detector, so I thought having an Arduino powered simple version of a lie detector could be used in a fun, novel setting. 
@@ -48,12 +62,13 @@ https://www.eecs.yorku.ca/~jr/res/m/MD/PulseSensor.pdf
 
 ### Conclusions
 
+The buzzer would have to be opted out for a speaker, and the speaker I had wasn't working, because I was missing a capacitor. I would like to extend the idea, by incorporating more inputs, and having a wider variety of outputs. For example, it can use another sensor to detect your blood pressure, and use a Bluetooth module to send this information over a web app that can text you or your doctor the details. I think there can be a practical initiative for this idea to work well for home health applications, obviously taking in safety considerations and limitations.
 
+I also was hesitant on how the Pulse Sensor would actually work, and if I had to change something about the project, I would have allowed it so that the earlobe was an input for the pulse, and then this way the hands were free to do something, the extended and future applications of this project would be to then take that pulse and raw data and allow the user to make decisions or do something, whether that be a game, or an activity, and allow them to actively monitor how there physiological state changes from time of day, to the person they meet, and what they do. 
 
 
 
 
 ***
-<script src="https://gist.github.com/tanveeralam1/d4e934fc384dcedbb2e6cef625480af9.js"></script>
 
 
