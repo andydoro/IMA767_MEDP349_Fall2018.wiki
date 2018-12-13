@@ -13,11 +13,29 @@ https://imgur.com/a/6iGWTv9
 
 https://www.youtube.com/watch?v=jW46wT00NzE
 
+**Materials**
+-3D printer
+-Adafruit Sound FX board
+-Wires
+-Speaker
+-Battery Pack
+
 I got it to work on the breadboard but once I moved it to the solder board I screwed up and soldered it in the wrong area leaving me no holes to solder the trigger into. so I soldered it to the bottom of the pin for 5. so that was a fix. but for some reason once i moved to the soldered board it stopped working. extremely sad. I tried to get the board off by melting and pulling on the audio board and I kept almost Burning my fingers. 
 
 So I freaked out because I couldnt find another audio fx board anywhere and i thought what if i built power outlet. then it could be inside the pedestal eventually and just have a running tape player with the play button on always on plugged into the the power outlet. So i built that.
 
 https://imgur.com/a/C4cwXfT
+
+**Materials**
+-Electrical Outlet Box
+-Electrical Outlet
+-Electrical Outlet Box Cover Plate 
+-3/8″ NM/SE Connector 
+-Power Strip
+-5V Relay
+-Signal, Vcc, and Ground Wires 
+-Arduino UNO R3 
+
 https://imgur.com/a/mn9yni6
 https://www.youtube.com/watch?v=46R3mKVjPvE
 this is work i built the idea off but the code is different
