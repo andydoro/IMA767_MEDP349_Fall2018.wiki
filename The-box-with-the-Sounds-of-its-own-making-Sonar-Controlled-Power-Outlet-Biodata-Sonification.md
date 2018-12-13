@@ -15,7 +15,7 @@ https://www.youtube.com/watch?v=jW46wT00NzE
 
 **Materials**
 -3D printer
--Adafruit Sound FX board
+-Adafruit Sound FX board -https://www.adafruit.com/product/2220
 -Wires
 -Speaker
 -Battery Pack
