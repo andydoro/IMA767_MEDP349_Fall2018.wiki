@@ -33,6 +33,9 @@ DO:
 * [Laura - Live Mini Subway Countdown Clock!](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Mini-Subway-Clock-using-Feather-Huzzah-ESP8266)
 * [Sara - DANCE BOP!](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/DANCE-BOP:-Sara-D's-Final-Project)
 * [Self-Driving Car](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/RC-Car-Project)
+* [Gidi - Synth in the Air](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Gigi's-final-project-Arduino-Theremin)
+
+
 
 ## Week 12
 ### due 12/4
