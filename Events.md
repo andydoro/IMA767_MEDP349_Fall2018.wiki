@@ -137,6 +137,10 @@ Dyker Heights, Brooklyn
 [i-Art Showcase](http://i-art.us/)  
 Black Box Gallery, HN 543, Hunter College
 
+### December 14 - March 31, 2019
+[The Road Ahead: Reimagining Mobility](https://www.cooperhewitt.org/channel/road-ahead/)   
+[Cooper Hewitt](https://www.cooperhewitt.org/), UES
+
 ### December 16-17
 [ITP Winter Show 2018](https://tisch.nyu.edu/itp/events/fall-2018/save-the-date--itp-winter-show-2018-)  
 [ITP](https://tisch.nyu.edu/itp), Greenwich Village
