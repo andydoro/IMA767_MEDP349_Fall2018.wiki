@@ -1,6 +1,10 @@
 # EEG Controlled Neopixels
 This is an extremely less complicated version than the one I intended to do. I might bring more stuff into class to make up for not being able to figure out the IOT stuff, but this is what I have so far. 
-
+video: https://photos.google.com/album/AF1QipMD8Hj_7zhWC-ew0cb2zDIEd2_7ySB-7FPfj6um/photo/AF1QipNBV3vuw746iOjhu-AvQyRDw5Fl_HYdt-2OKcKh
+https://photos.google.com/album/AF1QipMD8Hj_7zhWC-ew0cb2zDIEd2_7ySB-7FPfj6um/photo/AF1QipOor6ZE4pYpTjTKgvGtdh8sduVVPxGeEcMUVVtv
+https://photos.google.com/album/AF1QipMD8Hj_7zhWC-ew0cb2zDIEd2_7ySB-7FPfj6um/photo/AF1QipMcRaG6pl_KGNOvwaRh4dhfrzdhrImnJemQkjBZ
+https://photos.google.com/album/AF1QipMD8Hj_7zhWC-ew0cb2zDIEd2_7ySB-7FPfj6um/photo/AF1QipMYpEv0imZXNE142_ngYVvbbTqMhp-fxGJJySwE
+https://photos.google.com/album/AF1QipMD8Hj_7zhWC-ew0cb2zDIEd2_7ySB-7FPfj6um/photo/AF1QipMnXHEPU2S5UxogE9gpt2Vi2B57M232X1IRepee
 ## Code
 
 Gist: https://gist.github.com/avertrees/ebd5a62f8494d653866b58a3612da164#file-finalgist
