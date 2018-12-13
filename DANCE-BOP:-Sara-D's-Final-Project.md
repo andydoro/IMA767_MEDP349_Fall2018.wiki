@@ -55,7 +55,11 @@ I had to install a lot of libraries to find the one that would give me the resul
 [Gameplay Demo With Music](https://youtu.be/sIciwkI6G0o)
 
 ## Issues
-Pending.
+There were several issues over the course of the project, and a lot of things I really wanted to implement but unfortunately was not able to.  As an example, I really wanted to make the project more responsive.  There were several tutorials/libraries I saw where developers made LED lights blink depending on the frequency of sound in music, which I thought would be great for having my matrix display its arrows to the beat/bass of a song.  Adafruit's tutorial for music visualization mentioned the ELM-ChaN ffft library in particular, which would have been my first step towards responsiveness for this project. 
+
+Additionally, the gameplay of the project isn't... perfect.  Arduino DOES select direction randomly, but unfortunately, it can end up selecting the same direction twice.  This in of itself isn't a problem, but it becomes an issue when the arrows on the LED display smoothly lead into one another.  As a result, users can't tell when the Arduino selects a direction twice because the corresponding arrow just stays static on the screen.  The Arduino, however, is expecting two gestures from the user, and subsequently "strikes" them for not performing the action twice.  
+
+The joystick gestures themselves are tricky as well.  Users have to react quickly and hold the joystick a little longer than they may be accustomed to in order for the program to accept their input; hitting the selected direction and returning the joystick to the center position immediately afterwards will not be recognized as a valid input.  This is most likely due to the delay time on reading the input, or something related to it.  However, this drawback has an unexpected benefit: if users push the joystick in the wrong direction, but quickly correct themselves, they can still get the program to consider their input a "match."  It's trippy.
 
 ## Takeaways
-Pending.
+Say the rest out loud?
