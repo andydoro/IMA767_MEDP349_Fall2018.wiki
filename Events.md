@@ -141,6 +141,10 @@ Black Box Gallery, HN 543, Hunter College
 [The Road Ahead: Reimagining Mobility](https://www.cooperhewitt.org/channel/road-ahead/)   
 [Cooper Hewitt](https://www.cooperhewitt.org/), UES
 
+### December 14 - January 27, 2019 
+[UVA, Counterparts](https://bitforms.art/exhibitions/uva-2018)  
+[Bitforms](https://bitforms.art/), LES
+
 ### December 16-17
 [ITP Winter Show 2018](https://tisch.nyu.edu/itp/events/fall-2018/save-the-date--itp-winter-show-2018-)  
 [ITP](https://tisch.nyu.edu/itp), Greenwich Village
