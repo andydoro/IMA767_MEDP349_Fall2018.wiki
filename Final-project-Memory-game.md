@@ -16,12 +16,12 @@ This memory game starts with led blinks in random sequence of three and then it 
 <h2>Processes</h2>
 
 <h3>Wiring</h3>
-![img_6924](https://user-images.githubusercontent.com/39927430/50305645-743cef00-0461-11e9-8b87-8194fb153b66.jpg)
-![img_6913](https://user-images.githubusercontent.com/39927430/50305648-756e1c00-0461-11e9-9797-e92c97718dc4.jpg)
-![img_6925](https://user-images.githubusercontent.com/39927430/50305653-77d07600-0461-11e9-8969-ef96293fd001.jpg)
+![img_6913](https://user-images.githubusercontent.com/39927430/50314181-e5899b80-047b-11e9-8460-41f5e1e8cbd5.jpg)
+![img_6925](https://user-images.githubusercontent.com/39927430/50314183-e6223200-047b-11e9-8258-c99d64df016d.jpg)
+![img_6924](https://user-images.githubusercontent.com/39927430/50314189-e7535f00-047b-11e9-813e-7298beb67cc5.jpg)
 
 <h2>Final look</h2>
-![img_6917](https://user-images.githubusercontent.com/39927430/50305650-7606b280-0461-11e9-8117-d54d0bef75f6.jpg)
+![img_6917](https://user-images.githubusercontent.com/39927430/50314178-e4586e80-047b-11e9-98a7-001067177734.jpg)
 
 <h2>Code</h2>
 
