@@ -1,2 +1,6 @@
 For my final project I created a memory game with three arcade button and three led. 
-![](https://mail.google.com/mail/u/1?ui=2&ik=6ae2c5fbc0&attid=0.2&permmsgid=msg-a:r-4923493711875080169&th=167c4ad1659bf6e1&view=fimg&sz=s0-l75-ft&attbid=ANGjdJ_vr9scvLXmR1ZeYLMJ3w90NkhQ2mOmZEtqSYUkNkpoVoPojSjbpVPEat2p6i00NzN_2nspWktvwc_anV5d7gil3he_q4_esfZVK35aSQYlM6SeWXjL5laHT8E&disp=emb&realattid=167c4ac99224f9f72c2) 
+
+![img_6924](https://user-images.githubusercontent.com/39927430/50305645-743cef00-0461-11e9-8b87-8194fb153b66.jpg)
+![img_6913](https://user-images.githubusercontent.com/39927430/50305648-756e1c00-0461-11e9-9797-e92c97718dc4.jpg)
+![img_6917](https://user-images.githubusercontent.com/39927430/50305650-7606b280-0461-11e9-8117-d54d0bef75f6.jpg)
+![img_6925](https://user-images.githubusercontent.com/39927430/50305653-77d07600-0461-11e9-8969-ef96293fd001.jpg)
