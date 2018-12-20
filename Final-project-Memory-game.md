@@ -16,14 +16,14 @@ This memory game starts with led blinks in random sequence of three and then it 
 <h2>Processes</h2>
 
 <h3>Wiring</h3>
-![](https://user-images.githubusercontent.com/39927430/50314181-e5899b80-047b-11e9-8460-41f5e1e8cbd5.jpg)
-![](https://user-images.githubusercontent.com/39927430/50314183-e6223200-047b-11e9-8258-c99d64df016d.jpg)
-![](https://user-images.githubusercontent.com/39927430/50314189-e7535f00-047b-11e9-813e-7298beb67cc5.jpg)
+<br>![](https://user-images.githubusercontent.com/39927430/50314181-e5899b80-047b-11e9-8460-41f5e1e8cbd5.jpg)</br>
+<br>![](https://user-images.githubusercontent.com/39927430/50314183-e6223200-047b-11e9-8258-c99d64df016d.jpg)</br>
+<br>![](https://user-images.githubusercontent.com/39927430/50314189-e7535f00-047b-11e9-813e-7298beb67cc5.jpg)</br>
 
 <h2>Final look</h2>
-![](https://user-images.githubusercontent.com/39927430/50314178-e4586e80-047b-11e9-98a7-001067177734.jpg)
+<br>![](https://user-images.githubusercontent.com/39927430/50314178-e4586e80-047b-11e9-98a7-001067177734.jpg)</br>
 
 <h2>Code</h2>
 
 <h2>Working video</h2>
-[video] (https://www.youtube.com/watch?v=IYY8aar4KRk)
+<br>[video](https://www.youtube.com/watch?v=IYY8aar4KRk)</br>
