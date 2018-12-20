@@ -26,4 +26,4 @@ This memory game starts with led blinks in random sequence of three and then it 
 <h2>Code</h2>
 
 <h2>Working video</h2>
-[video](https://www.youtube.com/watch?v=IYY8aar4KRk)
+[video] (https://www.youtube.com/watch?v=IYY8aar4KRk)
