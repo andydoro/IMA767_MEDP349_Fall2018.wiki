@@ -35,7 +35,7 @@ DO:
 * [Atimu - Self-Driving Car](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/RC-Car-Project)
 * [Gigi - Synth in the Air](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Gigi's-final-project-Arduino-Theremin)
 * [Eddy](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/The-box-with-the-Sounds-of-its-own-making-Sonar-Controlled-Power-Outlet-Biodata-Sonification)
-* [Jialing](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Final-project--)
+* [Jialing](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Final-project----)
 
 
 ## Week 12
