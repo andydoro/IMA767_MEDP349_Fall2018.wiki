@@ -1,4 +1,4 @@
-For my final project I created a memory game with three arcade buttons and three leds. This is a way to test and improve your memory skills.
+For my final project, I created a memory game with three arcade buttons and three LEDs. This is a way to test and improve your memory skills.
 
 <h2>Materials needed</h2>
 <br>- 1 Arduino Uno </br>
@@ -11,7 +11,7 @@ For my final project I created a memory game with three arcade buttons and three
 <br>- 1 box </br>
 
 <h2>How it works</h2>
-This memory game starts with led blinks in random sequence of three and then it requires player to press the arcade button to match the led blinks. If player gets wrong the buzzer would buzz in a deep sound and restart the game. If the player matches the led blinks the buzzer would buzz in a lighter sound and the level increases. There are ten levels of the game, each level add up one led blinks. 
+This memory game starts with led blinks in a random sequence of three and then it requires the player to press the arcade button to match the led blinks. If the player gets wrong the buzzer would buzz in a deep sound and restart the game. If the player matches the led blinks the buzzer would buzz in a clear sound and the level increases. There are ten levels of the game, each level adds up one led blinks. 
 
 <h2>Processes</h2>
 
@@ -28,3 +28,6 @@ This memory game starts with led blinks in random sequence of three and then it 
 
 <h2>Working video</h2>
 <br><a href="https://www.youtube.com/watch?v=IYY8aar4KRk"> Working video </a></br>
+
+<h2>Conclusion</h2>
+Sometimes it doesn't work right. When I pressed the right button that corresponds to the sequences it makes the buzzing sound that says I got wrong. 
