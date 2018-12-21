@@ -1,5 +1,5 @@
 <h2>Insprations and related works</h2>
-For my final project, I created a memory game with three arcade buttons and three LEDs. This is a way to test and improve your memory skills. This is very similar to the game <a href="https://learn.sparkfun.com/tutorials/sik-experiment-guide-for-arduino---v32/experiment-16-simon-says> Simon Says </a> At first I wanted to create the mind game "Stroop Effect" but I did not get the display screen to display the color words, so I changed up my mind to create the memory game. 
+<br>For my final project, I created a memory game with three arcade buttons and three LEDs. This is a way to test and improve your memory skills. This is very similar to the game <a href="https://learn.sparkfun.com/tutorials/sik-experiment-guide-for-arduino---v32/experiment-16-simon-says> Simon Says </a> At first I wanted to create the mind game "Stroop Effect" <img src="https://camo.githubusercontent.com/9bad04064b24a6f877778f8d5f3873b0654c48cf/687474703a2f2f70686f746f73312e626c6f676765722e636f6d2f626c6f676765722f373337392f333033312f313630302f636f6c6f72746573742e676966"> but I did not get the display screen to display the color words, so I changed up my mind to create the memory game. </br>
 
 <h2>Materials needed</h2>
 <br>- 1 Arduino Uno </br>
