@@ -32,4 +32,4 @@ This memory game starts with led blinks in a random sequence of three and then i
 <br><a href="https://www.youtube.com/watch?v=IYY8aar4KRk"> Working video </a></br>
 
 <h2>Conclusion</h2>
-Sometimes it doesn't work right. When I pressed the right button that corresponds to the sequences it makes the buzzing sound that says I got wrong. 
+Overall, I like the end result of my project but sometimes it doesn't work right. When I pressed the right button that corresponds to the sequences it makes the buzzing sound that says I got wrong. 
