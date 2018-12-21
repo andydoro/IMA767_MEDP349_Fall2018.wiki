@@ -27,4 +27,4 @@ This memory game starts with led blinks in random sequence of three and then it 
 <br><a href="https://github.com/jialzzz417/code/blob/master/memory%20game%20code"> Memory game Code </a></br>
 
 <h2>Working video</h2>
-<br><a href="https://github.com/jialzzz417/code/blob/master/memory%20game%20code"> Memory game Code </a></br>
+<br><a href="https://www.youtube.com/watch?v=IYY8aar4KRk"> Working video </a></br>
