@@ -21,7 +21,10 @@ Once the concepts were ready for implementation, I chose to start with the simpl
 
 I started with some copper tape, which I hadn’t used prior. I used numerous tutorials to attempt to turn the LED on and off, but I was not very satisfied with the overall feel of the equipment. I could not always get the LED to light up, there had to be enough pressure applied on top of my switch. Out of frustration, I gave up, instead opting to depend on wires with the thin, small Adafruit Trinket microcontroller.
 
-I purchased my Adafruit Trinket and got to work. What I found easiest to do was that I would first create the system on my breadboard with Arduino Uno then switch out the Uno for the Trinket and adjust my code and wiring for the Trinket microcontroller. This interaction was relatively simple. 
+I purchased my Adafruit Trinket and got to work. What I found easiest to do was that I would first create the system on my breadboard with Arduino Uno then switch out the Uno for the Trinket and adjust my code and wiring for the Trinket microcontroller. This interaction was relatively simple. My final product only lit up one LED, but the original idea was to do 3 x's made up of LED lights. This was an overwhelming amount of wiring and soldering, so I downgraded to a more simple interaction than the plan.
+
+Original idea: 
+[video]
 
 Next, I moved onto the vibrating motor interaction. I used [this tutorial](http://www.learningaboutelectronics.com/Articles/Vibration-motor-circuit.php) and an[Adafruit DC Motor tutorial](https://learn.adafruit.com/adafruit-arduino-lesson-13-dc-motors/breadboard-layout) to help me with my wiring. My code was simple.
 
@@ -44,7 +47,9 @@ My TinkerCAD diagram of Arduino Uno button pressing wiring:
 ## Code: 
 
 [See LED light code](https://github.com/vanessasun64/PHYSICAL-COMPUTING-HW/blob/master/ledforfinalprojectbook.ino)
+
 [See speaker code](https://github.com/vanessasun64/PHYSICAL-COMPUTING-HW/blob/master/speaker.ino) – had an issue with the code. I think this is what the code is supposed to be, but the interaction kept recording button not pressed as 1. 
+
 [See vibration motor code](https://github.com/vanessasun64/PHYSICAL-COMPUTING-HW/blob/master/blinktrinketvibration.ino.ino)
 
 ## Disappointments, Challenges, and Final Thoughts:
