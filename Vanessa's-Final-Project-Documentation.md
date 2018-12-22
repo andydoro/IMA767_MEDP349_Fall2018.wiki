@@ -42,7 +42,9 @@ Here are some pictures of my perfboards. A lot of the soldering was really bad, 
 
 Breadboard wiring videos:
 
+
 My TinkerCAD diagram of Arduino Uno button pressing wiring:
+![](https://c2.staticflickr.com/8/7822/45700323354_2821fb35d9_b.jpg)
 
 ## Code: 
 
@@ -76,3 +78,5 @@ This issue proved to be fatal for that circuit and in the end, I wasn’t able t
 
 # I learned a lot throughout this project despite all my issues,
 including how to solder. I learned that our projects do not always come out the way we plan and to be honest, sometimes they’re utter failures. I learned that paper and circuitry don’t mix very well together, even with new progresses in our innovations, and they’re certainly not what I want to explore more. I used a new type of Arduino for the first time and found that I absolutely hated it. I hope to explore different boards and figure out which ones I like to use the best and what projects I can make out of them. Although this project was a personal disappointment, it will serve as a motivation and a lesson for future work. 
+
+![](https://www.youtube.com/watch?v=jX5wZLB_ass)
