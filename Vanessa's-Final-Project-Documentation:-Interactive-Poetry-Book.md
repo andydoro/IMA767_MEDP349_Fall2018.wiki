@@ -1,5 +1,3 @@
-# Final Documentation: Interactive Poetry Book
-
 # Idea:
 My original idea was to make an interactive poetry book, where a user could interact with pages of a book by pressing buttons to make sounds, LEDs light up, and more. This concept came from two sources: one was my own artwork and experience and the other was a designer.
 
