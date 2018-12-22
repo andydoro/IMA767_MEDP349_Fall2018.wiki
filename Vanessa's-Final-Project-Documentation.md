@@ -13,9 +13,9 @@ I started with an idea of what interactions I wanted for each page. I created a 
 
 The two pages that I was actually able to turn into interactions were:
 
-[pic]
-[pic]
+[LED](https://www.youtube.com/watch?v=fYPCdL4o_MU)
 
+[speaker](https://www.youtube.com/watch?v=jI1WLD48XmQ)
 
 Once the concepts were ready for implementation, I chose to start with the simplest interaction: one blinking LED light.
 
@@ -42,7 +42,7 @@ Here are some pictures of my perfboards. A lot of the soldering was really bad, 
 LED light:
 ![](https://c2.staticflickr.com/8/7901/45510704395_48d3b9d38c_b.jpg)
 
-The resistor on top was a mistake. One black wire is connected to ground and the other one is connected to pin 0.
+The resistor on top was a mistake. One black wire is connected to ground and the green one is connected to pin 0.
 
 Vibration motor:
 ![](https://c2.staticflickr.com/8/7912/45510707435_4c3fb67498_b.jpg)
