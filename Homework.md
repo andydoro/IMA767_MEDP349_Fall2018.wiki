@@ -36,7 +36,7 @@ DO:
 * [Gigi - Synth in the Air](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Gigi's-final-project-Arduino-Theremin)
 * [Eddy](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/The-box-with-the-Sounds-of-its-own-making-Sonar-Controlled-Power-Outlet-Biodata-Sonification)
 * [Jialing - Memory Game](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Final-project-Memory-game)
-
+* [Vanessa - Interactive Poetry Book](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa's-Final-Project-Documentation:-Interactive-Poetry-Book)
 
 ## Week 12
 ### due 12/4
