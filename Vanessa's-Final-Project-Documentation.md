@@ -23,8 +23,9 @@ I started with some copper tape, which I hadn’t used prior. I used numerous tu
 
 I purchased my Adafruit Trinket and got to work. What I found easiest to do was that I would first create the system on my breadboard with Arduino Uno then switch out the Uno for the Trinket and adjust my code and wiring for the Trinket microcontroller. This interaction was relatively simple. My final product only lit up one LED, but the original idea was to do 3 x's made up of LED lights. This was an overwhelming amount of wiring and soldering, so I downgraded to a more simple interaction than the plan.
 
-Original idea: 
-[video]
+[Original idea](https://www.youtube.com/watch?v=FdV87djlX0I)
+
+[Final product](https://www.youtube.com/watch?v=fYPCdL4o_MU)
 
 Next, I moved onto the vibrating motor interaction. I used [this tutorial](http://www.learningaboutelectronics.com/Articles/Vibration-motor-circuit.php) and an[Adafruit DC Motor tutorial](https://learn.adafruit.com/adafruit-arduino-lesson-13-dc-motors/breadboard-layout) to help me with my wiring. My code was simple.
 
@@ -38,10 +39,17 @@ I suppose my circuits alone were easy enough, but having to attach my LEDs, perf
 
 Here are some pictures of my perfboards. A lot of the soldering was really bad, as I had trouble figuring out how to desolder, too.
 
-[pics]
+LED light:
+![](https://c2.staticflickr.com/8/7901/45510704395_48d3b9d38c_b.jpg)
 
-Breadboard wiring videos:
+The resistor on top was a mistake. One black wire is connected to ground and the other one is connected to pin 0.
 
+Vibration motor:
+![](https://c2.staticflickr.com/8/7912/45510707435_4c3fb67498_b.jpg)
+
+![](https://c1.staticflickr.com/5/4834/45510710495_15ba039fe1_b.jpg)
+
+[Breadboard wiring video of speaker interaction](https://www.youtube.com/watch?v=Ytr3KACaswg)
 
 My TinkerCAD diagram of Arduino Uno button pressing wiring:
 ![](https://c2.staticflickr.com/8/7822/45700323354_2821fb35d9_b.jpg)
@@ -66,17 +74,20 @@ I had to adapt the code for Arduino Uno to the Trinket in order to put in that s
 
 I had to settle for the bulky Arduino Uno in the back of my book to make this interaction work.
 
-[pic]
+![](https://c2.staticflickr.com/8/7845/45510681285_22d7cd0453_b.jpg)
 
 # Batteries
 I bought a LiPo battery from Adafruit and two from Tinkersphere to power my three working interactions. However, they had different connectors that were too difficult for me to figure out what components to buy and how to connect them to the Trinket or Uno. I consulted [this tutorial](https://learn.adafruit.com/kaleidoscope-eyes-neopixel-led-goggles-trinket-gemma/wiring-soldering) to figure out how I would connect the battery to the Trinket, but having attached my Trinket to the perfboard and paper, this was too difficult to pursue. In the end, I had to make the decision to power my Trinket and Uno by connecting it to my computer. This was undesirable, but given this issue, I had to figure out a baseline for it to just function in general.
 
 # The Final Insult
-I had finished soldering one of my interactions: a vibrating motor disk that would vibrate every few seconds. I was particularly proud about that one because it gave a sort of shock effect to the viewer. However, one of the wires broke off, likely because the wires were thin and fragile and the vibration was rough enough to snap off the wire.
-[picture]
+I had finished soldering one of my interactions: a vibrating motor disk that would vibrate every few seconds. I was particularly proud about that one because it gave a sort of shock effect to the viewer. However, one of the wires broke off, likely because the wires were thin and fragile and the vibration was rough enough to snap off the wire. This happened to all my vibration motors (either the ground or power wire came off the motors!)
+![](https://c1.staticflickr.com/5/4833/45510685005_bfe7d3d3ed_b.jpg)
+
 This issue proved to be fatal for that circuit and in the end, I wasn’t able to use it at all despite every other part of the interaction being wired properly. 
 
 # I learned a lot throughout this project despite all my issues,
 including how to solder. I learned that our projects do not always come out the way we plan and to be honest, sometimes they’re utter failures. I learned that paper and circuitry don’t mix very well together, even with new progresses in our innovations, and they’re certainly not what I want to explore more. I used a new type of Arduino for the first time and found that I absolutely hated it. I hope to explore different boards and figure out which ones I like to use the best and what projects I can make out of them. Although this project was a personal disappointment, it will serve as a motivation and a lesson for future work. 
 
-[video of me having fun :)](https://youtu.be/jX5wZLB_ass)
+bonus having fun content!! 
+![](https://c1.staticflickr.com/5/4836/46423096951_8c51b1665d_b.jpg)
+[video](https://youtu.be/jX5wZLB_ass)
