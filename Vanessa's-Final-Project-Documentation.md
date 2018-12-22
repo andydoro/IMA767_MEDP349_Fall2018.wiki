@@ -1,6 +1,6 @@
-### Final Documentation: Interactive Poetry Book
+# Final Documentation: Interactive Poetry Book
 
-## Idea:
+# Idea:
 My original idea was to make an interactive poetry book, where a user could interact with pages of a book by pressing buttons to make sounds, LEDs light up, and more. This concept came from two sources: one was my own artwork and experience and the other was a designer.
 
 I have been poet for most of my life, so it makes sense that for a while, I experimented with different mediums of art to change a viewer’s experience of my words. These include primarily a mix of video art and performance art with varying degrees of success. Creating a spin on the classic book form like I intended to do for this interactive book project was an exciting endeavor to further play with showing my written work in a different way. 
@@ -8,7 +8,7 @@ I have been poet for most of my life, so it makes sense that for a while, I expe
 I stumbled upon an interactive book by a designer, Ariel Cotton, while researching ideas for this project. She created 3 different interactive books that I aspired to emulate in functionality. [My original proposal](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa's-Final-Project-Proposal) has a longer dissection of my thoughts on her books.
 
 
-## General process:
+# General process:
 I started with an idea of what interactions I wanted for each page. I created a few drawings, which were featured on a previous [Update](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa's-Final-Project-Update-1) for this project.
 
 The two pages that I was actually able to turn into interactions were:
@@ -32,7 +32,7 @@ Next, I moved onto the vibrating motor interaction. I used [this tutorial](http:
 Lastly, I worked on a mini speaker interaction. My original idea was to have the user press a button, which activated a sound- one that’s quite unpleasant to hear. They would be prompted to consider what would happen if they pressed the button twice, three times, ten times, a hundred, and if they think anything will change. I wanted to put a different a sound on the seventh click in a row and the tenth, one that was pleasant. However, I had enough trouble with the assembly and soldering as it was. I used [the Adafruit tutorial on button pressing](https://learn.adafruit.com/experimenters-guide-for-metro/circ07-wiring) to wire my button correctly.
 
 
-## Wiring:
+# Wiring:
 This was the most difficult part for me, especially as someone who hadn’t done any soldering before the project. Just assembling and soldering proved to be the most overwhelming part of the work.
 
 I suppose my circuits alone were easy enough, but having to attach my LEDs, perfboards, microcontrollers, and wires around paper was tricky. 
@@ -54,7 +54,7 @@ Vibration motor:
 My TinkerCAD diagram of Arduino Uno button pressing wiring:
 ![](https://c2.staticflickr.com/8/7822/45700323354_2821fb35d9_b.jpg)
 
-## Code: 
+# Code: 
 
 [See LED light code](https://github.com/vanessasun64/PHYSICAL-COMPUTING-HW/blob/master/ledforfinalprojectbook.ino)
 
@@ -62,24 +62,24 @@ My TinkerCAD diagram of Arduino Uno button pressing wiring:
 
 [See vibration motor code](https://github.com/vanessasun64/PHYSICAL-COMPUTING-HW/blob/master/blinktrinketvibration.ino.ino)
 
-## Disappointments, Challenges, and Final Thoughts:
+# Disappointments, Challenges, and Final Thoughts:
 
 Honestly, I am a bit dissatisfied with the final result of the project, but perhaps I had unachievable, overly ambitious expectations, especially with the time that I was able to put into the project. In the end, I had to sacrifice a lot of the aesthetics. One important decision I made at the end messed up my presentation as well: I did not solder the tactile button to the perf board because I was unsure how to solder the metal parts to the board, as they were curved and not the same as soldering wires. This made my sound interaction a bit buggy (if the wire did not touch the copper of the perf board correctly, there was no sound). Nevertheless, it ended up working okay overall, and my final hopes were just to have a working project given the depth and multitude of my issues, which I did deliver upon, even if it was a bit far from my original vision.
 
-# Incorrect Board
+## Incorrect Board
 For much of the beginning of the project, I had actually been using the wrong board. I used the default “Arduino Gemma” as a board, but of course, this led to issues. At first, I was able to upload to the board multiple times- this is why I did not realize there was anything wrong. I noticed a trend in errors I would get whenever I would try to upload to my Trinket, though: the computer couldn’t find the device. Originally, I thought this might have been a microUSB issue, but I had been able to upload to the board before. I found the right installation process to download the Adafruit boards, which were different from the pre-installed boards that come with the Arduino IDE download.
 
-# Adapting Code for the Trinket: Speaker Issues
+## Adapting Code for the Trinket: Speaker Issues
 I had to adapt the code for Arduino Uno to the Trinket in order to put in that sound interaction. This meant that the “tone(PIN, frequency, length)” code that you can use for the Arduino Uno would be different on the Trinket. However, I could not find the appropriate code change online. I found that the Adafruit Trinket does not actually have many resources and tutorials online, as it must not be used as extensively as other boards, which meant that I felt alone while attempting to figure out 
 
 I had to settle for the bulky Arduino Uno in the back of my book to make this interaction work.
 
 ![](https://c2.staticflickr.com/8/7845/45510681285_22d7cd0453_b.jpg)
 
-# Batteries
+## Batteries
 I bought a LiPo battery from Adafruit and two from Tinkersphere to power my three working interactions. However, they had different connectors that were too difficult for me to figure out what components to buy and how to connect them to the Trinket or Uno. I consulted [this tutorial](https://learn.adafruit.com/kaleidoscope-eyes-neopixel-led-goggles-trinket-gemma/wiring-soldering) to figure out how I would connect the battery to the Trinket, but having attached my Trinket to the perfboard and paper, this was too difficult to pursue. In the end, I had to make the decision to power my Trinket and Uno by connecting it to my computer. This was undesirable, but given this issue, I had to figure out a baseline for it to just function in general.
 
-# The Final Insult
+## The Final Insult
 I had finished soldering one of my interactions: a vibrating motor disk that would vibrate every few seconds. I was particularly proud about that one because it gave a sort of shock effect to the viewer. However, one of the wires broke off, likely because the wires were thin and fragile and the vibration was rough enough to snap off the wire. This happened to all my vibration motors (either the ground or power wire came off the motors!)
 ![](https://c1.staticflickr.com/5/4833/45510685005_bfe7d3d3ed_b.jpg)
 
