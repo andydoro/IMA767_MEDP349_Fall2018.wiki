@@ -38,3 +38,5 @@ void loop() {
 }
 
 Video of the assignment: https://youtu.be/z0oo_qF-6R4
+
+A problem I ran to was that I was only able to get 4 out of the 6 LED working. I tried to change the code to match only 4 LED working. However this was difficult to do, so I decided to use the original code and took out the 2 led which weren't working. 
