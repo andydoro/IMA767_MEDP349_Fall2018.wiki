@@ -257,10 +257,9 @@ Also, you can consider submitting your political artwork to [The Art of Protest]
 * Tanveer - [Halloween Update](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer:-Halloween-and-For-Loops)
 * Edward - [arrays](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/arrays)
 * Atimu - [Musical Keyboard](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Musical-Keyboard)
-* Scarlett - https://m.youtube.com/my_videos
 * Vanessa - [Array/Loop HW](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Arrays-and-For-Loops-Homework)
 * Sara - [Refactored Stoplight!](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Sara-D.'s-Refactored-STOPLIGHT-Code!)
-* Scarlett - [arrays and for loops homework] (https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Arrays-and-For-Loops-HW)
+* Scarlett - [arrays and for loops homework](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Arrays-and-For-Loops-HW)
 ## Week 4
 ### due 10/9
 
