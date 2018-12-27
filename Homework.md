@@ -309,7 +309,7 @@ Also, you can consider submitting your political artwork to [The Art of Protest]
 * Atimu - [Button-Activated Color-Changing LED](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Button-Activated-Color-Changing-LED)
 * Tanveer- [Sensor Based Buzzer](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer:-Interactive-Homework)
 * Mark Carles- [AnalogDigital Conversion](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/ADC)
-* Scarlett - [LED buttons] (https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/LED-with-a-attempt-to-use-the-button)
+* Scarlett- [LED buttons](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/LED-with-a-attempt-to-use-the-button)
 ## Week 2
 ### due 9/25
 
