@@ -283,7 +283,7 @@ Also, you can consider submitting your political artwork to [The Art of Protest]
 * Atimu - [Shift Register LEDs HW](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Shift-Registers-HW)
 * Mark Carles - [Shift Register](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Shift-Register-Mark-Carles)
 * Vanessa - [SHIFT REGISTER](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa's-Shift-Register-HW)
-
+* Scarlett - [Shift register](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Shift-Register-H-W)
 
 ## Week 3
 ### due 10/2
