@@ -227,7 +227,7 @@ Also, you can consider submitting your political artwork to [The Art of Protest]
 * Mark Carles - [Halloween Clank Buddy](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Robot-Buddy)
 * Vanessa - [25 degrees celsius light](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa's-Temperature-Diode-Sensor-Homework)
 * Atimu - [Temperature Sensor Output Display](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Temperature-Sensor-Output-Display)
-*Scarlett - [Photo Resistor](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Photoresistor-assignment)
+* Scarlett - [Photo Resistor](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Photoresistor-assignment)
 
 ## Week 5
 ### due 10/16
