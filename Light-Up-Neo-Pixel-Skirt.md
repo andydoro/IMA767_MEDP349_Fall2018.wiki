@@ -24,7 +24,7 @@ Hot Glue Gun for sticking the temperature to the Mini Breadboard with the wires.
 
 Needles
 
-****What it is? What does it do?****
+****What it is? What does it do?:****
 
 My piece is a handmade light up skirt with Three Neo Pixel there are colored blue. What is unique about the skirt is that when the temperature reaches above 25 degrees the color of the Neo pixels change to red. 
 
@@ -40,7 +40,7 @@ In my piece, I combined Neo Pixels (which light up) when the Lily Pad is turned 
 
 Although it is something that is going on, I wouldn't say that there is such a large market for mixing lights and electronics with fashion and I was curious what would happen if the 2 components were combined. 
 
-**What are my inspirations?**
+**What are my inspirations?:**
 
 Inspirations for this piece of work were three fashion designers: Vivenne Westwood, Issey Miyake and Marimekko.
 
@@ -52,6 +52,17 @@ In my skirt I used Marimekko Fabric to create my skirt. Marimekko is a Finnish f
 
 Here are some examples of Issey Miyake, Vivienne Westwood and Marimekko work: 
 
+https://imgur.com/a/hLwEJzZ
 
-**Discuss challenges, design decisions**
+**Discuss challenges, design decisions:**
 
+Some of the challenges which I had to over come when creating this piece was working with the conductive thread and sewing the neo pixels in the correct way. It took me longer than anticipated to understand the format of sewing the Neo Pixels in the correct way to make sure the DI and DO's and + and - between the 3 Neo pixels all matched up together in the right way. Another issue that I ran into was how much more fragile conductive thread was than I anticipated. As a result of this a design decision I chose to make was to have the Neo pixels closer to each other than perhaps I had initially anticipated. This decision came as a result of the fragility of working with conductive thread. Another design decision I decided to make was using a yellow marker before I decided to thread the conductive thread so I knew the path I was going to create. 
+
+Attached are images to see the design process:
+
+https://imgur.com/a/kanPOZY
+
+**Conclusion:**
+
+
+  
