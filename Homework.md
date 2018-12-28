@@ -105,7 +105,7 @@ Think of this as a simulation of your final project that exists in the playteste
 * Jialing - [Final Project Proposal](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Jialing's-final-Project-Proposal)
 * Tanveer - [Proposal](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Tanveer's-Proposal:)
 * Sara - [Final Project Proposal - Dance Bop](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Sara-D's-ACTUAL-Final-Project-Idea)
-*Scarlett -[Final Project Proposal](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/_new)
+* Scarlett -[Final Project Proposal](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/_new)
 ## Week 9
 ### due 11/13
 
