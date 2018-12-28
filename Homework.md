@@ -38,7 +38,7 @@ DO:
 * [Jialing - Memory Game](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Final-project-Memory-game)
 * [Vanessa - Interactive Poetry Book](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa's-Final-Project-Documentation:-Interactive-Poetry-Book)
 * [Dongni - Jump jump jump! For freedom!](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Yang_Final-Project)
-
+* [Scarlett - Light up Skirt](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Light-Up-Neo-Pixel-Skirt/_edit)
 ## Week 12
 ### due 12/4
 
