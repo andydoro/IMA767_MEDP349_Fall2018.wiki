@@ -39,6 +39,7 @@ DO:
 * [Vanessa - Interactive Poetry Book](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Vanessa's-Final-Project-Documentation:-Interactive-Poetry-Book)
 * [Dongni - Jump jump jump! For freedom!](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Yang_Final-Project)
 * [Scarlett - Light up Skirt](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Scarlett-Lingwood-Final-Project)
+* [Amy - Anhinga Marionette](https://github.com/AMJ00/final-project/wiki/AJ-Final-Project---Anhinga-Marionette)
 ## Week 12
 ### due 12/4
 
